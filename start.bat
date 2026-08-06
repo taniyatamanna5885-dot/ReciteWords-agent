@@ -43,21 +43,31 @@ if not exist "%~dp0frontend\node_modules" (
     cd /d "%~dp0"
 )
 
-REM ===== 3. 启动后端 =====
+REM ===== 3. 清理残留端口进程（防止端口冲突） =====
 echo.
-echo [1/3] 启动后端 (127.0.0.1:8001)...
+echo [1/4] 检查端口占用...
+for /f "tokens=5" %%p in ('netstat -ano ^| findstr ":8001 " ^| findstr "LISTENING"') do (
+    taskkill /f /pid %%p >nul 2>&1 && echo [OK] 已清理占用 8001 端口的旧进程
+)
+for /f "tokens=5" %%p in ('netstat -ano ^| findstr ":8000 " ^| findstr "LISTENING"') do (
+    taskkill /f /pid %%p >nul 2>&1 && echo [OK] 已清理占用 8000 端口的旧进程
+)
+
+REM ===== 4. 启动后端 =====
+echo.
+echo [2/4] 启动后端 (127.0.0.1:8001)...
 cd /d "%~dp0backend"
 start "EngLearn-Backend" cmd /k "python -m uvicorn main:app --host 127.0.0.1 --port 8001"
 cd /d "%~dp0"
 
-REM ===== 4. 启动前端 =====
-echo [2/3] 启动前端 (localhost:5173)...
+REM ===== 5. 启动前端 =====
+echo [3/4] 启动前端 (localhost:5173)...
 cd /d "%~dp0frontend"
 start "EngLearn-Frontend" cmd /k "npm run dev"
 cd /d "%~dp0"
 
-REM ===== 5. 等待服务就绪并打开浏览器 =====
-echo [3/3] 等待服务启动...
+REM ===== 6. 等待服务就绪并打开浏览器 =====
+echo [4/4] 等待服务启动...
 timeout /t 6 /nobreak >nul
 start http://localhost:5173
 

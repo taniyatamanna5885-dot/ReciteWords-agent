@@ -23,6 +23,13 @@ def _build_model_name() -> str:
     return model
 
 
+def _is_deepseek() -> bool:
+    """判断当前是否使用 DeepSeek 接口"""
+    model = settings.llm.model.lower()
+    base_url = (settings.llm.base_url or "").lower()
+    return "deepseek" in model or "deepseek.com" in base_url
+
+
 async def chat_completion(
     messages: list[dict],
     temperature: Optional[float] = None,
@@ -57,6 +64,13 @@ async def chat_completion(
     # 设置自定义 base_url
     if settings.llm.base_url:
         kwargs["api_base"] = settings.llm.base_url
+
+    # DeepSeek V4 默认开启思考模式，思考内容（reasoning_content）会占用
+    # max_tokens 预算。当思考过长时，最终正文（content）会被截断为空，
+    # 触发"AI 连续多次返回空内容"。文章/题目生成为创作类任务，关闭思考
+    # 模式既避免 token 被耗尽，也避免思考模式破坏严格 JSON 输出。
+    if _is_deepseek():
+        kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
 
     response = await litellm.acompletion(**kwargs)
     return response.choices[0].message.content

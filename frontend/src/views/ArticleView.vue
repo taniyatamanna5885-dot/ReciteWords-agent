@@ -29,9 +29,13 @@
         </button>
       </div>
 
-      <div v-if="generatingArticle && !article" class="text-center py-8">
-        <div class="animate-pulse text-gray-500">
-          AI 正在创作文章，请稍候...
+      <div v-if="generatingArticle && !article" class="text-center py-12">
+        <div class="flex flex-col items-center gap-3">
+          <div class="w-10 h-10 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin"></div>
+          <div class="text-gray-600 font-medium">
+            Thinking{{ dots }}
+          </div>
+          <p class="text-sm text-gray-400">AI 正在根据今日单词创作文章，请耐心等待</p>
         </div>
       </div>
 
@@ -43,7 +47,7 @@
         点击"生成文章"按钮，AI 将根据今日单词生成一篇英文短文
       </div>
 
-      <div v-if="articleError" class="mt-3 text-sm text-red-500">
+    <div v-if="!generatingArticle && !generatingQuestions && articleError" class="mt-3 text-sm text-red-500">
         {{ articleError }}
       </div>
     </div>
@@ -62,9 +66,13 @@
         </button>
       </div>
 
-      <div v-if="generatingQuestions" class="text-center py-8">
-        <div class="animate-pulse text-gray-500">
-          AI 正在出题，请稍候...
+      <div v-if="generatingQuestions" class="text-center py-12">
+        <div class="flex flex-col items-center gap-3">
+          <div class="w-10 h-10 border-4 border-emerald-200 border-t-emerald-600 rounded-full animate-spin"></div>
+          <div class="text-gray-600 font-medium">
+            Thinking{{ dots }}
+          </div>
+          <p class="text-sm text-gray-400">AI 正在根据文章出题，请耐心等待</p>
         </div>
       </div>
 
@@ -138,15 +146,31 @@
         </div>
       </div>
 
-      <div v-if="questionsError" class="mt-3 text-sm text-red-500">
+      <div v-if="!generatingArticle && !generatingQuestions && questionsError" class="mt-3 text-sm text-red-500">
         {{ questionsError }}
       </div>
     </div>
   </div>
 </template>
 
+<style scoped>
+.thinking-dots::after {
+  display: inline-block;
+  animation: dots 1.5s steps(4, end) infinite;
+  content: '';
+}
+
+@keyframes dots {
+  0%   { content: ''; }
+  25%  { content: '.'; }
+  50%  { content: '..'; }
+  75%  { content: '...'; }
+  100% { content: ''; }
+}
+</style>
+
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { getGeneratedContent, generateArticle, generateQuestions } from '../api'
 
 const props = defineProps({
@@ -161,6 +185,25 @@ const articleError = ref('')
 const questionsError = ref('')
 const showAnswers = ref(false)
 const userAnswers = ref({})
+
+// Thinking 动画：循环显示 . → .. → ... → ''
+const dots = ref('')
+let dotsTimer = null
+const startDots = () => {
+  const stages = ['', '.', '..', '...']
+  let i = 0
+  dotsTimer = setInterval(() => {
+    i = (i + 1) % 4
+    dots.value = stages[i]
+  }, 500)
+}
+const stopDots = () => {
+  if (dotsTimer) {
+    clearInterval(dotsTimer)
+    dotsTimer = null
+  }
+  dots.value = ''
+}
 
 const renderedArticle = computed(() => {
   if (!article.value) return ''
@@ -186,26 +229,42 @@ onMounted(async () => {
 const doGenerateArticle = async () => {
   generatingArticle.value = true
   articleError.value = ''
+  startDots()
   try {
     const res = await generateArticle(props.recordId)
-    article.value = res.data.article
+    if (!res.data.article || !res.data.article.trim()) {
+      articleError.value = 'AI 返回内容为空，请点击"重新生成"重试'
+    } else {
+      article.value = res.data.article
+    }
   } catch (e) {
     articleError.value = e.response?.data?.detail || '文章生成失败，请检查 LLM 配置'
   } finally {
     generatingArticle.value = false
+    stopDots()
   }
 }
 
 const doGenerateQuestions = async () => {
   generatingQuestions.value = true
   questionsError.value = ''
+  startDots()
   try {
     const res = await generateQuestions(props.recordId)
-    questions.value = res.data.questions
+    if (!res.data.questions || res.data.questions.length === 0) {
+      questionsError.value = 'AI 返回的题目无效，请点击"生成题目"重试'
+    } else {
+      questions.value = res.data.questions
+    }
   } catch (e) {
     questionsError.value = e.response?.data?.detail || '题目生成失败，请检查 LLM 配置'
   } finally {
     generatingQuestions.value = false
+    stopDots()
   }
 }
+
+onUnmounted(() => {
+  stopDots()
+})
 </script>

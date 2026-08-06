@@ -718,5 +718,2525 @@
     "phonetic": "/ɪˈvɒlv/",
     "meaning": "v. (使)逐步发展，(使)逐渐演变",
     "example": "Curriculums—from grammar school to college—should evolve to focus less on memorizing facts and more on creativity and complex communication. (2018年Text 1) 课程——从语法学校课程到大学课程——都应该与时俱进，从关注记忆力转变为激发艺术文化和关注表达能力。"
+  },
+  {
+    "word": "survival",
+    "phonetic": "/səˈvaɪvl/",
+    "meaning": "n. 幸存，残存；残存物，遗迹",
+    "example": "The survival of the species depends on its ability to adapt to changing environments. 物种的生存取决于其适应变化环境的能力。"
+  },
+  {
+    "word": "innovation",
+    "phonetic": "/ˌɪnəˈveɪʃn/",
+    "meaning": "n. 革新，创新；新观念，新方法，新发明",
+    "example": "So it seems paradoxical to talk about habits in the same context as creativity and innovation. (2009年Text 1) 因此，将习惯和创造、创新联系到一起似乎很矛盾。"
+  },
+  {
+    "word": "policy",
+    "phonetic": "/ˈpɒləsi/",
+    "meaning": "n. 政策，方针；策略，精明的行为，上策",
+    "example": "The government introduced a new environmental policy to reduce air pollution. 政府出台了一项新的环保政策以减少空气污染。"
+  },
+  {
+    "word": "profit",
+    "phonetic": "/ˈprɒfɪt/",
+    "meaning": "n. 收益；利润；赢利；益处，得益 vt. 有益于，对（某人）有好处 vi. 获利",
+    "example": "The company made a huge profit from its new product line. 这家公司从新产品线中获得了巨额利润。"
+  },
+  {
+    "word": "supreme",
+    "phonetic": "/suːˈpriːm/",
+    "meaning": "a. 最高的；至高的，无上的；最重要的",
+    "example": "States will be able to force more people to pay sales tax when they make online purchases under a Supreme Court decision Thursday. (2018年Text 4) 美国最高法院在周四做出裁决，每个州都有权强制更多消费者网购时支付销售税。"
+  },
+  {
+    "word": "temper",
+    "phonetic": "/ˈtempə/",
+    "meaning": "n. 心境，脾气，性情；恶劣的心情，烦躁 vt. 使缓和；冲淡",
+    "example": "He lost his temper when he found his bike had been stolen. 当他发现自行车被偷时，他发脾气了。"
+  },
+  {
+    "word": "engage",
+    "phonetic": "/ɪnˈɡeɪdʒ/",
+    "meaning": "v. 从事于，使忙于；约定，订婚；保证，担保；雇，聘 vt. 吸引（注意力）",
+    "example": "Spero is too much engaged in her work. (2004年Text 3) 斯佩罗太专注于她自己的工作了。"
+  },
+  {
+    "word": "agency",
+    "phonetic": "/ˈeɪdʒənsi/",
+    "meaning": "n. 代理行，经销处；（政府的）特种机构",
+    "example": "She found a job through a local employment agency. 她通过当地的一家职业介绍所找到了工作。"
+  },
+  {
+    "word": "nevertheless",
+    "phonetic": "/ˌnevəðəˈles/",
+    "meaning": "ad. 然而；尽管如此；不过；仍然",
+    "example": "Stratford cries poor traditionally. Nevertheless every hotel in town seems to be adding a new wing or cocktail lounge. (2006年Text 2) 斯特拉特福德（镇）有哭穷的传统。但是，镇上每个饭店好像都在建配楼和鸡尾酒吧。"
+  },
+  {
+    "word": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "meaning": "n. 资料；（画等的）背景，底子；学历，经历，阅历，出身",
+    "example": "His background in computer science helped him get the job. 他的计算机科学背景帮助他得到了这份工作。"
+  },
+  {
+    "word": "phenomenon",
+    "phonetic": "/fəˈnɒmɪnən/",
+    "meaning": "n. 现象；特殊的人（事物、事件等）",
+    "example": "The air flowing over a bird's wings curls upwards behind the wingtips, a phenomenon known as upwash. (2010年英语二Part B) 气流在划过鸟类双翼时会在其后弯曲向上，这是一种被称为上升流的现象。"
+  },
+  {
+    "word": "emphasis",
+    "phonetic": "/ˈemfəsɪs/",
+    "meaning": "n. 强调；重点，重要性",
+    "example": "The new curriculum places more emphasis on practical skills. 新课程更加注重实践技能。"
+  },
+  {
+    "word": "scale",
+    "phonetic": "/skeɪl/",
+    "meaning": "n. 鳞；天平；比例尺；规模；音阶 vt. 按比例逐步变化 vi. 缩小",
+    "example": "Now the nation's top patent court appears completely ready to scale back on business-method patents. (2010年Text 2) 目前，国家最高专利法庭准备缩减商业方法专利，这些专利自10年前首次批准以来就备受争议。"
+  },
+  {
+    "word": "track",
+    "phonetic": "/træk/",
+    "meaning": "n. 足迹，踪迹，车辙；小道，小径；（物体移动的）轨迹 vt. 追踪，跟踪；留下印迹",
+    "example": "The police used dogs to track the missing hiker in the mountains. 警方用警犬在山里追踪失踪的徒步者。"
+  },
+  {
+    "word": "replace",
+    "phonetic": "/rɪˈpleɪs/",
+    "meaning": "vt. 替换；代替；把…放回原位；（用…）替换",
+    "example": "The challenge the computer mounts to television thus bears little similarity to one format being replaced by another in the manner of record players being replaced by CD players. (2012年Part B) 因此，电脑对电视的挑战，与CD播放机取代录音机这种以一种形式取代另一种形式的方式大不相同。"
+  },
+  {
+    "word": "audience",
+    "phonetic": "/ˈɔːdiəns/",
+    "meaning": "n. 观众，听众，读者；追随者；拥护者，爱好者",
+    "example": "The speaker addressed an audience of over five hundred students. 演讲者面向五百多名学生听众发言。"
+  },
+  {
+    "word": "unique",
+    "phonetic": "/juːˈniːk/",
+    "meaning": "a. 唯一的，仅有的；独一无二的，独特的；不平常的，特别的",
+    "example": "We aim to be objective, but we cannot escape the context of our unique life experiences. (2012年Text 3) 我们想要客观，但是我们逃脱不掉自己独特的生活背景。"
+  },
+  {
+    "word": "origin",
+    "phonetic": "/ˈɒrɪdʒɪn/",
+    "meaning": "n. 起源，根源；出身",
+    "example": "The origin of this tradition can be traced back to the 18th century. 这一传统的起源可追溯到18世纪。"
+  },
+  {
+    "word": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "meaning": "vi. 竞赛；竞争；比得上",
+    "example": "Small businesses often struggle to compete with large online retailers. 小企业往往难以与大型在线零售商竞争。"
+  },
+  {
+    "word": "enterprise",
+    "phonetic": "/ˈentəpraɪz/",
+    "meaning": "n. 事业，计划，行动；事业心，冒险精神；企业，公司",
+    "example": "The enterprise has grown from a small shop into an international company. 这家企业已从一家小商店成长为跨国公司。"
+  },
+  {
+    "word": "means",
+    "phonetic": "/miːnz/",
+    "meaning": "n. 方法，手段；工具；金钱，财产",
+    "example": "By no means should you give up your dreams because of one failure. 你决不应该因为一次失败就放弃梦想。"
+  },
+  {
+    "word": "respond",
+    "phonetic": "/rɪˈspɒnd/",
+    "meaning": "v.（以口头或书面方式）回答 vi. 响应，有反应",
+    "example": "Yet humans remain fascinated by the idea of robots that would look, move, and respond like humans. (2019年Text 3) 然而，人们仍然痴迷于幻想机器人的世界，机器人如同真人一样，会运动，会有反应。"
+  },
+  {
+    "word": "deliver",
+    "phonetic": "/dɪˈlɪvə/",
+    "meaning": "vt. 传递；送交；把…递向；发表，讲述；给…接生；解救",
+    "example": "The twist? Half of the pens would deliver an electric shock when clicked. (2018年英语二Use of English) 事实是这些笔中有一半在按下笔尖时会使人触电。"
+  },
+  {
+    "word": "arise",
+    "phonetic": "/əˈraɪz/",
+    "meaning": "vi. 起，上升；形成，（问题、机遇、情况）出现；产生；群起反对",
+    "example": "It is speculated that gardens arise from a basic human need. (2013年Part B) 据推测，花园的出现是源自人类的一种基本需要。"
+  },
+  {
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "meaning": "vt. 申请，请求，适用 vt. 使用，运用，实施；施，涂",
+    "example": "The subtle and intelligent little book The Marketplace of Ideas: Reform and Resistance in the American University should be read by every student thinking of applying to take a doctoral degree. (2011年Part B) 每一个想申请博士学位的学生都应该读一本书，它有一个微妙而引人深思的名字：《观点的市场：美国大学的改革和阻力》。"
+  },
+  {
+    "word": "understanding",
+    "phonetic": "/ˌʌndəˈstændɪŋ/",
+    "meaning": "n. 理解能力；了解；协定，协议 a. 有理解力的；体谅的，宽容的",
+    "example": "A good teacher has a deep understanding of how students learn. 一位好老师对学生的学习方法有深刻的理解。"
+  },
+  {
+    "word": "reasonable",
+    "phonetic": "/ˈriːznəbl/",
+    "meaning": "a. 合情合理的；（价格）公道的；尚好的；过得去的",
+    "example": "The price seems reasonable for such high-quality work. 就这种高质量的工作而言，这个价格似乎公道。"
+  },
+  {
+    "word": "contrast",
+    "phonetic": "/ˈkɒntrɑːst/",
+    "meaning": "n. 对比，对照；悬殊差别；形成对照；反差 v. 使成对比",
+    "example": "By contrast, the second proposal is much more practical than the first. 相比之下，第二个提议比第一个实际得多。"
+  },
+  {
+    "word": "possibility",
+    "phonetic": "/ˌpɒsəˈbɪləti/",
+    "meaning": "n. 可能性；可能",
+    "example": "It's not beyond the realms of possibility that the security services do bug important public figures. 安全部门完全有可能窃听重要公众人物的谈话。"
+  },
+  {
+    "word": "expand",
+    "phonetic": "/ɪkˈspænd/",
+    "meaning": "v. 扩大，增大，（使）膨胀；详述（故事、论证等），引申 vi.（人）变得友善或健谈",
+    "example": "But what will be the nature of that difference? Merely expanding the orchestra's repertoire will not be enough. (2011年Text 1) 但变化差异到底是什么？仅仅增加乐团演出的曲目是不够的。"
+  },
+  {
+    "word": "comment",
+    "phonetic": "/ˈkɒment/",
+    "meaning": "n. 评论；批评；议论；说明，写照 v. 作注解，作评注，发表评论",
+    "example": "Toward the end of the evening I commented that women frequently complain that their husbands don't talk to them. (2010年英语二Text 2) 那晚的聚会即将结束时，我评论道，女性常常抱怨自己的丈夫不和她们交谈。"
+  },
+  {
+    "word": "neglect",
+    "phonetic": "/nɪˈɡlekt/",
+    "meaning": "vt. 忽视，疏忽；弃置；遗漏 n. 疏忽，忽视",
+    "example": "To take this approach to the New Englanders normally means to start with the Puritans' theological innovations and their distinctive ideas about the church-important subjects that we may not neglect. (2009年Text 4) 以这种方法看待新英格兰人通常意味着要从这些清教徒的神学变革以及他们对基督教会的独特观念入手——这些是不容忽略的主题。"
+  },
+  {
+    "word": "intelligent",
+    "phonetic": "/ɪnˈtelɪdʒənt/",
+    "meaning": "a. 聪明的；理解力强的；有智力的",
+    "example": "The intelligent assistant can understand complex questions and provide useful answers. 这个智能助手能够理解复杂问题并提供有用的答案。"
+  },
+  {
+    "word": "reform",
+    "phonetic": "/rɪˈfɔːm/",
+    "meaning": "v.（使）改革，改过 n. 改革，改良，改进",
+    "example": "The government promised to reform the education system within five years. 政府承诺在五年内改革教育体系。"
+  },
+  {
+    "word": "preserve",
+    "phonetic": "/prɪˈzɜːv/",
+    "meaning": "vt. 保护，保存；维护；保存（食物） n. 果酱；私人渔猎区；独有的爱好",
+    "example": "Because of longer life spans, Americans are also boosting their savings to preserve their nest eggs. (2007年Text 4) 美国人也在增加储蓄以保存自己的养老储蓄金。"
+  },
+  {
+    "word": "crime",
+    "phonetic": "/kraɪm/",
+    "meaning": "n. 罪，罪行；违法犯罪活动；不道德的行为，罪过",
+    "example": "The police are still investigating the crime that happened last night. 警方仍在调查昨晚发生的那起罪行。"
+  },
+  {
+    "word": "motion",
+    "phonetic": "/ˈməʊʃn/",
+    "meaning": "n.（物体的）运动；手势，眼色，动作；提议 v.（向…）打手势，示意",
+    "example": "He made a quick motion for me to follow him. 他迅速打了个手势，示意我跟他走。"
+  },
+  {
+    "word": "fulfill",
+    "phonetic": "/fʊlˈfɪl/",
+    "meaning": "vt. 履行（诺言等）；执行（命令等）；达到（目的）；使结束（亦作 fulfil）",
+    "example": "To fulfill these objectives, we must adopt the above mentioned measures. 要达到这些目的，我们必须采取上述措施。"
+  },
+  {
+    "word": "affluent",
+    "phonetic": "/ˈæfluənt/",
+    "meaning": "a. 富裕的，富足的；繁荣的",
+    "example": "They both come from relatively affluent backgrounds. 他们两人都来自比较富裕的家庭。"
+  },
+  {
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "meaning": "vt. 分配，配给；拨出",
+    "example": "The government has allocated £100 million to the job creation programs. 政府拨出一亿英镑用于一项创造就业机会的计划。"
+  },
+  {
+    "word": "prospect",
+    "phonetic": "/ˈprɒspekt/",
+    "meaning": "n. 指望；展望；很快会发生的事，前景，视野；探，勘察（矿藏）",
+    "example": "If circumstances always determined the life and prospects of people, then humanity would never have progressed. (2011年Part C) 如果环境总是能够决定人们的生活和前途，那么人类将永远无法前进。"
+  },
+  {
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒuət/",
+    "meaning": "n. 大学毕业生，学士学位获得者；研究生 v. 大学毕业，获学士学位；划分级别",
+    "example": "She will graduate from university with a degree in medicine next year. 她明年将从大学毕业，获得医学学位。"
+  },
+  {
+    "word": "consumption",
+    "phonetic": "/kənˈsʌmpʃn/",
+    "meaning": "n. 消耗，挥霍，浪费；消耗量；消费；身体损耗，肺结核",
+    "example": "Energy conservation, a shift to other fuels and a decline in the importance of heavy, energy-intensive industries have reduced oil consumption. (2002年Text 3) 能源储备、替代燃料以及能源密集型重工业重要性的降低，这些都减少了石油的消耗量。"
+  },
+  {
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃə/",
+    "meaning": "n. 特征，特色；面貌；（报纸、杂志上的）特写（报道），故事片 vt. 由…主演，为…特别做广告 vi. 起重要作用",
+    "example": "This spectacular event, now in its 5th year, features a stunning catwalk show. 这一盛事如今已是举办的第5个年头，其重头戏是一场精彩纷呈的时装秀。"
+  },
+  {
+    "word": "classical",
+    "phonetic": "/ˈklæsɪkl/",
+    "meaning": "a. 古典的，经典的；传统的；古典文学的；极好的，第一流的",
+    "example": "She prefers classical music to pop music. 与流行音乐相比，她更喜欢古典音乐。"
+  },
+  {
+    "word": "source",
+    "phonetic": "/sɔːs/",
+    "meaning": "n. 源头；来源；起因 vt. 具体指出…的来源；从特定来源获得",
+    "example": "The journalist refused to reveal the source of the information. 记者拒绝透露信息的来源。"
+  },
+  {
+    "word": "reveal",
+    "phonetic": "/rɪˈviːl/",
+    "meaning": "vt. 显露；揭露（发）；泄露；显示出，展现出",
+    "example": "So when young people are critical of an over-tweeting president, they reveal a mental discipline in thinking skills—and in their choices on when to share on social media. (2018年Text 2) 因此，当年轻人批评过度使用推特的总统时，他们在批判性思考技巧方面表现出了一种精神上的自律。"
+  },
+  {
+    "word": "impose",
+    "phonetic": "/ɪmˈpəʊz/",
+    "meaning": "vt. 强加；征税；以…欺骗",
+    "example": "Yet rather than empowering teachers to find what works best for their students, the policy imposes a flat, across-the-board rule. (2012年英语二Text 1) 然而，该规定不是授权教师去探索什么样的作业最适合学生，而是强加了一个死板、统一的规则。"
+  },
+  {
+    "word": "communication",
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+    "meaning": "n. 通讯，通信；交流；书信；传达",
+    "example": "Curriculums—from grammar school to college—should evolve to focus less on memorizing facts and more on creativity and complex communication. (2018年Text 1) 所有课程——语法学校课程到大学课程——都应向创造性及复杂沟通方向发展而不仅仅关注记忆能力。"
+  },
+  {
+    "word": "convention",
+    "phonetic": "/kənˈvenʃn/",
+    "meaning": "n.（会议的）召集；会议，（定期）大会；全体与会者；社会习俗；惯例，（行为的）准则；国际公约，契约",
+    "example": "But the idea that the journalist must understand the law more profoundly than an ordinary citizen rests on an understanding of the established conventions and special responsibilities of the news media. (2007年Part C) 但是这种观点——新闻记者必须比普通公民更为深刻地理解法律——是基于对新闻媒体的既定惯例和特殊职责的理解。"
+  },
+  {
+    "word": "judgment",
+    "phonetic": "/ˈdʒʌdʒmənt/",
+    "meaning": "n. 意见，看法，评价；判断力；（法庭上或法官的）审判，判决",
+    "example": "Don't rush to judgment before you know all the facts. 在了解全部事实之前不要急于下判断。"
+  },
+  {
+    "word": "creative",
+    "phonetic": "/kriˈeɪtɪv/",
+    "meaning": "a. 创造性的，有创造力的；独创的",
+    "example": "The creative team came up with an innovative advertising campaign. 创意团队想出了一个创新的广告宣传活动。"
+  },
+  {
+    "word": "electronic",
+    "phonetic": "/ɪˌlekˈtrɒnɪk/",
+    "meaning": "a. 电子的；电子操纵的",
+    "example": "Electronic devices have changed the way we communicate. 电子设备改变了我们的交流方式。"
+  },
+  {
+    "word": "conduct",
+    "phonetic": "/ˈkɒndʌkt/ n.；/kənˈdʌkt/ v.",
+    "meaning": "n. 举止，行为；管理（方式），实施（方式） v. 为人；处理，实施；指挥；做向导；传导；举办，举行",
+    "example": "The teacher conducted an experiment to show how plants grow. 老师做了一个实验来展示植物如何生长。"
+  },
+  {
+    "word": "inflation",
+    "phonetic": "/ɪnˈfleɪʃn/",
+    "meaning": "n. 物价飞涨；通货膨胀（率）",
+    "example": "High inflation makes everyday goods more expensive for ordinary families. 高通胀让普通家庭日常用品更贵。"
+  },
+  {
+    "word": "confuse",
+    "phonetic": "/kənˈfjuːz/",
+    "meaning": "v.（使）混乱，搞乱；混淆；（使）模糊不清；使困惑，扰乱",
+    "example": "Don't confuse my silence with agreement. 不要把我的沉默误以为是同意。"
+  },
+  {
+    "word": "witness",
+    "phonetic": "/ˈwɪtnəs/",
+    "meaning": "n. 目击者，见证人；证据，证言 vt. 目击，注意到；…作证 vi. 作证；证明",
+    "example": "The year 1886 witnessed the first extended translation into English of the writings of Benjamin. 1886年，本杰明的作品第一次有了长篇英译本。"
+  },
+  {
+    "word": "differ",
+    "phonetic": "/ˈdɪfə/",
+    "meaning": "vi. 有区别，不同，相异；不同意，意见相左，持不同看法",
+    "example": "My opinion differs from yours on this matter. 在这件事上我的意见与你的不同。"
+  },
+  {
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "meaning": "n. 消耗，消费；[复数]开支，业务费用；价钱",
+    "example": "The author believes that the devoted concertgoers ignore the expenses of live performances. (2011年Text 1) 作者认为这些音乐会的发烧友们忽略了听现场音乐演奏的成本问题。"
+  },
+  {
+    "word": "tendency",
+    "phonetic": "/ˈtendənsi/",
+    "meaning": "n. 趋势，趋向；癖好，秉性，自然倾向",
+    "example": "There is a growing tendency for people to work from home. 越来越多的人倾向于在家工作。"
+  },
+  {
+    "word": "whereas",
+    "phonetic": "/wɛər'æz/",
+    "meaning": "conj. 考虑到，鉴于；然而，但是",
+    "example": "Pensions are linked to inflation, whereas they should be linked to the cost of living. 养老金与通货膨胀挂钩，然而它们其实应该和生活费用挂钩。"
+  },
+  {
+    "word": "reward",
+    "phonetic": "/rɪ'wɔːd/",
+    "meaning": "n. 报酬；报答；赏金；酬金 vt. 酬谢；奖赏；报答；惩罚",
+    "example": "Hard work usually brings its own reward. 努力工作通常会有回报。"
+  },
+  {
+    "word": "alter",
+    "phonetic": "/'ɔːltə/",
+    "meaning": "v. 改变，改动，变更",
+    "example": "The key to reforming higher education, concludes Mr. Menand, is to alter the way in which \"the producers of knowledge are produced.\" (2011年 Part B) 莫南德先生总结道，高等教育改革的关键在于改变\"培养知识分子\"的方式。"
+  },
+  {
+    "word": "reflect",
+    "phonetic": "/rɪ'flekt/",
+    "meaning": "vt. 反射（热、光、声或影像等）；表达，反映 vi. 仔细考虑",
+    "example": "McGee says leaving without a position lined up gave him time to reflect on what kind of company he wanted to run. (2011年 Text 2) 麦基说，离开时并没有找好下家，让他有时间思考他想经营怎样的公司。"
+  },
+  {
+    "word": "philosopher",
+    "phonetic": "/fɪ'lɒsəfə/",
+    "meaning": "n. 哲学家；达观的人，豁达的哲人",
+    "example": "Socrates was a famous philosopher in ancient Greece. 苏格拉底是古希腊著名的哲学家。"
+  },
+  {
+    "word": "fundamental",
+    "phonetic": "/ˌfʌndə'mentl/",
+    "meaning": "a. 基础的，基本的；根本的，本质的 n. 基本原理，基本规律，法则",
+    "example": "Indeed, there is something a little absurd in the state getting involved in the planning of such a fundamentally \"grassroots\" concept as community sports associations. (2017年英语二 Text 1) 的确，对于政府来说，参与到社区运动联盟这一如此巨大的\"草根\"计划中多多少少有些荒谬。"
+  },
+  {
+    "word": "aware",
+    "phonetic": "/ə'weə/",
+    "meaning": "a. 知道的，明白的；见闻广博的；感兴趣的",
+    "example": "We should be aware of the environmental problems around us. 我们应该意识到我们周围的环境问题。"
+  },
+  {
+    "word": "element",
+    "phonetic": "/'elɪmənt/",
+    "meaning": "n. [化]元素；（少量的）成分，要素；部件；[复数]基础，纲要，原理；[复数]自然力",
+    "example": "Such standardized tests may not assess all the important elements necessary to succeed in school and in life, argues Robert J. Sternberg. (2007年 Text 2) 斯特恩伯格认为，这类标准化测试也许并不能评估学业和生活的成功所必需的所有重要因素。"
+  },
+  {
+    "word": "range",
+    "phonetic": "/reɪndʒ/",
+    "meaning": "n.（可度量的）变动范围 vi. 在某范围内变化；漫游 vt. 排列",
+    "example": "Events are free, staffed by thousands of volunteers. Runners range from four years old to grandparents; their times range from Andrew Baddeley's world record 13 minutes 48 seconds up to an hour. (2017年英语二 Text 1) 这些项目免费，由成千上万的志愿者组成。这些跑友年龄小到4岁，大到爷爷辈，他们的运动时长短到 Andrew Baddeley 的13分48秒的世界纪录，长到一个小时。"
+  },
+  {
+    "word": "question",
+    "phonetic": "/'kwestʃən/",
+    "meaning": "n. 问题；争端；疑问 vt. 盘问，审问；对…提出质疑（异议）",
+    "example": "The police questioned the witness for several hours. 警方盘问了证人好几个小时。"
+  },
+  {
+    "word": "commit",
+    "phonetic": "/kə'mɪt/",
+    "meaning": "vt. 犯（罪），做（错事）；把…委托给；使做出保证；使承诺；承担义务",
+    "example": "The President is committed to reforming health care. 总统承诺改革卫生保健制度。"
+  },
+  {
+    "word": "regulation",
+    "phonetic": "/ˌregjʊ'leɪʃən/",
+    "meaning": "n. 规则，条例，法令；管制，规定",
+    "example": "The new regulation will take effect next month. 新规定将于下个月生效。"
+  },
+  {
+    "word": "fairly",
+    "phonetic": "/'feəlɪ/",
+    "meaning": "ad. 适当地；相当地；公平地；完全，简直",
+    "example": "He was willing to assert that \"I have a fair share of invention, and of common sense or judgment, such as every fairly successful lawyer or doctor must have.\" (2008年 Part C) 他愿意承认\"就像每位很成功的律师或医生一样，我有不错的创造力、对常识的判断力。\""
+  },
+  {
+    "word": "avoid",
+    "phonetic": "/ə'vɔɪd/",
+    "meaning": "vt. 避免，预防；避开，躲避",
+    "example": "You should avoid eating too much sugar. 你应该避免吃太多糖。"
+  },
+  {
+    "word": "guarantee",
+    "phonetic": "/ˌgærən'tiː/",
+    "meaning": "n. 保证书，保证，（代人）担保 vt. 保证，担保；允诺，许诺",
+    "example": "In order to guarantee safety of generations to come, we should do our best. 我们应该竭力去保证后代的安全。"
+  },
+  {
+    "word": "significant",
+    "phonetic": "/sɪg'nɪfɪkənt/",
+    "meaning": "a. 重要的，有重大意义的；值得注意的",
+    "example": "The discovery was significant for the development of medicine. 这一发现对医学发展具有重要意义。"
+  },
+  {
+    "word": "justice",
+    "phonetic": "/'dʒʌstɪs/",
+    "meaning": "n. 正义；公正；法律制裁；审判员，法官",
+    "example": "The lawyer devoted his life to fighting for justice. 这位律师毕生为正义而战。"
+  },
+  {
+    "word": "association",
+    "phonetic": "/əˌsəʊʃɪ'eɪʃən/",
+    "meaning": "n. 协会，社团；联合，联系；联想",
+    "example": "She has a long association with the local art association. 她与当地艺术协会有着长期的联系。"
+  },
+  {
+    "word": "precise",
+    "phonetic": "/prɪ'saɪs/",
+    "meaning": "a. 清晰的；精确的；精密的；恰好的",
+    "example": "Yet it is precisely these non-celebrity influentials who, according to the two-step-flow theory, are supposed to drive social epidemics by influencing their friends and colleagues directly. (2010年 Text 3) 然而，根据二元传播理论，恰恰就是这些非名人的人，通过影响他们的朋友和同事从而推动了社会流行。"
+  },
+  {
+    "word": "committee",
+    "phonetic": "/kə'mɪtɪ/",
+    "meaning": "n. 委员会，全体委员",
+    "example": "The committee will meet next Monday to discuss the plan. 委员会将于下周一开会讨论该计划。"
+  },
+  {
+    "word": "effective",
+    "phonetic": "/ɪ'fektɪv/",
+    "meaning": "a. 生效的，起作用的；显著的；事实上的；效果不错的",
+    "example": "This medicine is effective against headaches. 这种药对治头痛很有效。"
+  },
+  {
+    "word": "threaten",
+    "phonetic": "/'θretən/",
+    "meaning": "vt. 威胁，扬言要；预示（不好的事） vi. 威胁，恫吓；构成威胁；即将发生",
+    "example": "But we are now knowledgeable enough to reduce many of the risks that threatened the existence of earlier humans, and to improve the lot of those to come. (2013年 Text 3) 但是，我们现在有广博的知识，能够减少许多威胁早期人类存在的风险，未来更会提高更多。"
+  },
+  {
+    "word": "sustain",
+    "phonetic": "/sə'steɪn/",
+    "meaning": "vt. 维持；蒙受，遭受；支撑；确认",
+    "example": "The soil was too dry to sustain crops. 土壤太干，无法维持作物生长。"
+  },
+  {
+    "word": "panel",
+    "phonetic": "/'pænəl/",
+    "meaning": "n.（门、墙等的）嵌板；控制板，仪表盘；专门小组",
+    "example": "A panel of experts will evaluate the proposals. 一个专家小组将评估这些提案。"
+  },
+  {
+    "word": "constitute",
+    "phonetic": "/'kɒnstɪtjuːt/",
+    "meaning": "vt. 构成，组成；设立，建立；制定（法律等）；指定，任命",
+    "example": "\"Large numbers of physicians seem unconcerned with the pain their patients are needlessly and predictably suffering,\" to the extent that it constitutes \"systematic patient abuse.\" (2002年 Text 4) 许多医生对病人遭受不必要的、可预见的痛苦无动于衷，甚至构成\"蓄意虐待病人\"。"
+  },
+  {
+    "word": "assist",
+    "phonetic": "/ə'sɪst/",
+    "meaning": "vt. & vi. 帮助，支援",
+    "example": "The nurse assisted the doctor during the operation. 手术期间护士协助医生。"
+  },
+  {
+    "word": "database",
+    "phonetic": "/'deɪtəbeɪs/",
+    "meaning": "n. 数据库；资料库",
+    "example": "The company stores customer information in a secure database. 公司将客户信息存储在安全的数据库中。"
+  },
+  {
+    "word": "mode",
+    "phonetic": "/məʊd/",
+    "meaning": "n. 方式，样式，风格",
+    "example": "The phone has a special power-saving mode. 这款手机有一种特殊的省电模式。"
+  },
+  {
+    "word": "relationship",
+    "phonetic": "/rɪ'leɪʃənʃɪp/",
+    "meaning": "n. 友谊；关系；联系；亲属关系",
+    "example": "Trust is the foundation of any healthy relationship. 信任是任何健康关系的基础。"
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪks'tʃeɪndʒ/",
+    "meaning": "n. 交换；电话交换台；交易所；（短期）交火，交谈 vt. 交易，调换",
+    "example": "We exchanged phone numbers before leaving. 离开前我们交换了电话号码。"
+  },
+  {
+    "word": "leisure",
+    "phonetic": "/'leʒə/",
+    "meaning": "n. 空闲时间，闲暇；悠闲",
+    "example": "Reading is one of my favorite leisure activities. 阅读是我最喜欢的休闲活动之一。"
+  },
+  {
+    "word": "presence",
+    "phonetic": "/'prezəns/",
+    "meaning": "n. 出席，到场；存在；（某国在外国的）势力；仪态，风采",
+    "example": "Your presence at the meeting is very important. 你出席这次会议非常重要。"
+  },
+  {
+    "word": "confront",
+    "phonetic": "/kən'frʌnt/",
+    "meaning": "vt. 迎面遇到，遭遇；正视；使面对，使面临；（困难等）临头；使当面对质",
+    "example": "But not even a great health-care system can cure death—and our failure to confront that reality now threatens this greatness of ours. (2003年 Text 4) 但是即使是有一个伟大的医疗卫生体系，死亡也是无法战胜的——而我们不能正视这个现实却正在危及我们医疗体系的伟大。"
+  },
+  {
+    "word": "global",
+    "phonetic": "/'gləʊbəl/",
+    "meaning": "a. 全球的，全世界的；整体的，全面的",
+    "example": "Climate change is a global problem that requires global cooperation. 气候变化是一个需要全球合作的全球性问题。"
+  },
+  {
+    "word": "justify",
+    "phonetic": "/'dʒʌstɪfaɪ/",
+    "meaning": "vt. 证明（别人认为不合理的事情）有道理，为…辩护；是…的正当理由",
+    "example": "It is curious that Stephen Koziatek feels almost as though he has to justify his efforts to give his students a better future. (2018年英语二 Text 1) 奇怪的是，Stephen Koziatek 感觉好像他必须证明自己所做的是为了给学生一个更美好的未来。"
+  },
+  {
+    "word": "philosophy",
+    "phonetic": "/fɪ'lɒsəfɪ/",
+    "meaning": "n. 哲学；以哲学为基础的各种思想体系，哲学体系",
+    "example": "His philosophy of life is to stay positive and keep learning. 他的人生哲学是保持积极并不断学习。"
+  },
+  {
+    "word": "assume",
+    "phonetic": "/ə'sjuːm/",
+    "meaning": "vt. 假定，假设，以为；装作，假装；担任，承担；呈现（外观、样子）",
+    "example": "\"Many young people assume a great deal of personal responsibility for educating themselves and actively seeking out opposing viewpoints,\" the survey concluded. (2018年英语二 Text 2) \"许多年轻人承担着沉重的进行自我教育和积极寻求相对立观点的义务，\"调查总结到。"
+  },
+  {
+    "word": "systematic",
+    "phonetic": "/ˌsɪstɪ'mætɪk/",
+    "meaning": "a. 有系统的，成体系的；有条理的；彻底的",
+    "example": "The police conducted a systematic search of the area. 警方对该地区进行了系统的搜查。"
+  },
+  {
+    "word": "objective",
+    "phonetic": "/əb'dʒektɪv/",
+    "meaning": "n. 任务；目标；目的 a. 客观的，不带偏见的",
+    "example": "We need to set clear objectives for this project. 我们需要为这个项目设定明确的目标。"
+  },
+  {
+    "word": "significance",
+    "phonetic": "/sɪg'nɪfɪkəns/",
+    "meaning": "n. 意义；意思；重要性",
+    "example": "The significance of this discovery cannot be overstated. 这一发现的重要性怎么强调都不为过。"
+  },
+  {
+    "word": "abuse",
+    "phonetic": "/ə'bjuːz/",
+    "meaning": "vt. & n. 滥用；虐待，伤害；辱骂，诋毁",
+    "example": "Other identifiable causes of offensive acts include frustration or failure in school, the increased availability of drugs and alcohol, and the growing incidence of child abuse and child neglect. (2004年 Use of English) 其他明显的犯罪原因包括青少年在学业上的挫败、有毒品和酒更容易获得，以及虐待和忽视儿童的情形增长。"
+  },
+  {
+    "word": "boom",
+    "phonetic": "/buːm/",
+    "meaning": "vt. 发出隆隆声；兴旺；迅速发展 n. 贸易繁荣时期",
+    "example": "Many consumers seem to have been influenced by stock-market swings, which investors now view as a necessary ingredient to a sustained boom. (2004年 Text 3) 许多消费者似乎已经受到了股票市场波动的影响，但投资者却把这种波动看作是持续繁荣必不可少的因素。"
+  },
+  {
+    "word": "extend",
+    "phonetic": "/ɪk'stend/",
+    "meaning": "vi. 延伸；延续 vt. 延长，达到（某一点）；尽可能地伸开（身体）；[正式]给予，提供",
+    "example": "In the landmark 1975 decision Taylor v. Louisiana, the Supreme Court extended the requirement that juries be representative of all parts of the community to the state level. (2010年英语二 Text 4) 泰勒诉路易斯安那州案的裁决是一项里程碑。根据该裁决，最高法院把陪审团成员应该代表社会的各个阶层这一要求延伸到州的级别。"
+  },
+  {
+    "word": "primary",
+    "phonetic": "/'praɪmərɪ/",
+    "meaning": "a. 首要的，主要的；（教育）初等的，小学的；最初阶段的，起初的",
+    "example": "The primary goal of education is to cultivate critical thinking. 教育的首要目标是培养批判性思维。"
+  },
+  {
+    "word": "suicide",
+    "phonetic": "/'suːɪsaɪd/",
+    "meaning": "n. 自杀；自取灭亡；自杀式袭击",
+    "example": "The novel deals with the sensitive topic of suicide. 这部小说涉及自杀这一敏感话题。"
+  },
+  {
+    "word": "physician",
+    "phonetic": "/fɪ'zɪʃən/",
+    "meaning": "n. 医生，内科医生",
+    "example": "The physician recommended more exercise and less stress. 医生建议多运动、少压力。"
+  },
+  {
+    "word": "secure",
+    "phonetic": "/sɪ'kjʊə/",
+    "meaning": "a. 安全的；可靠的；稳定的 vt. 取得；保卫；紧闭",
+    "example": "Make sure the door is locked and the windows are secure. 确保门锁好，窗户紧闭。"
+  },
+  {
+    "word": "reduction",
+    "phonetic": "/rɪ'dʌkʃən/",
+    "meaning": "n. 减少，减低，减轻",
+    "example": "The reduction in pollution has improved air quality. 污染的减少改善了空气质量。"
+  },
+  {
+    "word": "intention",
+    "phonetic": "/ɪn'tenʃən/",
+    "meaning": "n. 意图，目的；打算",
+    "example": "This has resulted in protests from social scientists. But the intention is not to neglect social science; rather, the complete opposite. (2013年 Part B) 这招致社会科学家抗议。但我们的目的是不要忽视社会科学，事实却恰恰相反。"
+  },
+  {
+    "word": "exceptional",
+    "phonetic": "/ɪk'sepʃənəl/",
+    "meaning": "a. 特别的，异常的；杰出的，优秀的",
+    "example": "She has exceptional talent in mathematics. 她在数学方面有着杰出的天赋。"
+  },
+  {
+    "word": "assumption",
+    "phonetic": "/ə'sʌmpʃən/",
+    "meaning": "n. 假定，假设，假想；假装；（责任的）承担",
+    "example": "The court's ruling is based on the assumption that public officials are justified in addressing the needs of their constituents. (2017年 Text 4) 法院的判决是基于官员合法解决其选民的需求的前提条件下。"
+  },
+  {
+    "word": "radical",
+    "phonetic": "/'rædɪkəl/",
+    "meaning": "a. 彻底的，根本的；激进的",
+    "example": "Mr. McWhorter acknowledges that formal language is not strictly necessary, and proposes no radical education reforms—he is really grieving over the loss of something beautiful more than useful. (2005年 Text 4) 麦荷特先生认为正式语言并非不可或缺，也没有提出要进行彻底的教育改革——他其实只是哀叹那些美好却不实用东西的消逝。"
+  },
+  {
+    "word": "interpret",
+    "phonetic": "/ɪn'tɜːprɪt/",
+    "meaning": "v. 理解；解释，阐明；表达，演绎，演奏，表演；口译",
+    "example": "One could interpret much of the work of Beethoven by saying that suffering is inevitable, but the courage to fight it renders life worth living. (2014年 Part C) 人们会将贝多芬的很多作品解释为——痛苦是难免的，但是与痛苦抗争的勇气使生活有价值。"
+  },
+  {
+    "word": "procedure",
+    "phonetic": "/prə'siːdʒə/",
+    "meaning": "n. 程序；（做事情的）步骤，手续",
+    "example": "Please follow the standard procedure when applying for a visa. 申请签证时请遵循标准程序。"
+  },
+  {
+    "word": "structure",
+    "phonetic": "/'strʌktʃə/",
+    "meaning": "n. 结构；建筑物；条理 vt. 构成，组织",
+    "example": "The course is structured around a series of lectures. 这门课程围绕一系列讲座组织而成。"
+  },
+  {
+    "word": "originate",
+    "phonetic": "/ə'rɪdʒɪneɪt/",
+    "meaning": "vi. 起源于，来自，产生 vt. 创造，创始，开创",
+    "example": "The group in question are a particular people originated from central Europe. The process is natural selection. (2008年 Use of English) 所说的这群人起源于中欧的一个独特民族，整个过程就是自然选择。"
+  },
+  {
+    "word": "include",
+    "phonetic": "/ɪn'kluːd/",
+    "meaning": "vt. 包括；包含；计入；包住",
+    "example": "But it did so while holding its nose at the ethics of his conduct, which included accepting gifts such as a Rolex watch and a Ferrari automobile from a company seeking access to government. (2017年 Text 4) 虽然法院推翻了之前的判决，但是对麦克唐纳的受贿行为却嗤之以鼻，包括他接受了试图获取与政府官员取得联系的公司所赠送的一块劳力士手表和一辆法拉利汽车等礼物。"
+  },
+  {
+    "word": "partly",
+    "phonetic": "/'pɑːtlɪ/",
+    "meaning": "ad. 部分地，不完全地；有几分",
+    "example": "The project was delayed partly because of bad weather. 该项目延误部分是因为天气不好。"
+  },
+  {
+    "word": "stock",
+    "phonetic": "/stɒk/",
+    "meaning": "n. 储存，存货；股票；血统；牲畜 vt. 供货；备有 a. 常备的；陈腐的",
+    "example": "The FASB and IASB have been exactly that, cleaning up rules on stock options and pensions, for example, against hostility from special interests. (2010年 Text 4) FASB 和 IASB 过去一直如此，例如，不顾特殊利益的强烈反对，整顿股票期权和养老金的会计准则。"
+  },
+  {
+    "word": "despite",
+    "phonetic": "/dɪs'paɪt/",
+    "meaning": "prep. 不管，任凭",
+    "example": "Despite the rain, they went out for a walk. 尽管下雨，他们还是出去散步。"
+  },
+  {
+    "word": "label",
+    "phonetic": "/'leɪbl/",
+    "meaning": "n. 标签，签条，标记 vt. 给…贴标签；把…列为一类",
+    "example": "In the last decades or so, advances in technology have allowed mass-market labels such as Zara, H&M, and Uniqlo to react to trends more quickly and anticipate demand more precisely. (2013年 Text 1) 在过去的几十年，科技的进步使得大众品牌，例如 Zara、H&M 和 Uniqlo，可以对流行趋势作出快速反应，并能更精准地预测市场需求。"
+  },
+  {
+    "word": "prolong",
+    "phonetic": "/prə'lɒŋ/",
+    "meaning": "vt. 延长，拉长；拖延，延期",
+    "example": "The meeting was prolonged by another hour due to the heated discussion. 由于讨论激烈，会议又延长了一个小时。"
+  },
+  {
+    "word": "attach",
+    "phonetic": "/ə'tætʃ/",
+    "meaning": "vt. 系，贴；连接；使依恋，使喜爱；认为有（重要性、责任等）；使附属",
+    "example": "According to the standard history of American philosophy, nowhere else in colonial America was \"so much importance attached to intellectual pursuits.\" (2009年 Text 4) 根据美国标准哲学史记载，在殖民时代的美国，任何其他地区都没有\"如此注重对知识的追求\"。"
+  },
+  {
+    "word": "implication",
+    "phonetic": "/ˌɪmplɪ'keɪʃən/",
+    "meaning": "n. 含义，意味；暗示，暗指；卷入，牵连；可能产生的影响，可能的后果",
+    "example": "The implication is that Millennials prefer news from the White House to be filtered through other sources, not a president's social media platform. (2018年 Text 2) 这意味着千禧一代更希望来自白宫的消息通过其他渠道得以透露，而不是总统的社交媒体平台。"
+  },
+  {
+    "word": "balance",
+    "phonetic": "/'bæləns/",
+    "meaning": "n. 天平；平衡；余额 vt. 权衡；（使）平衡，均等；结算",
+    "example": "I have an Excel template for a week of breakfast, lunch and dinner. Stop laughing: it's not just cost effective but helps you balance your diet. (2013年英语二 Part B) 我有一个 Excel 表格模板记录一周早午晚餐。不要笑！这个表格不但可以有效控制花费，而且还可以帮助均衡饮食。"
+  },
+  {
+    "word": "convince",
+    "phonetic": "/kən'vɪns/",
+    "meaning": "vt. 使确信，使信服；使知错；证明或宣判某人有罪",
+    "example": "Darwin was convinced that the loss of these tastes was not only a loss of happiness, but might possibly be injurious to the intellect, and more probably to the moral character. (2008年 Part C) 达尔文确信，没有了这些爱好不只是少了乐趣，而且还可能有损一个人的思维能力，更有可能导致一个人道德品质下降。"
+  },
+  {
+    "word": "basis",
+    "phonetic": "/'beɪsɪs/",
+    "meaning": "n. 基础，根据；主要部分（复数 bases）",
+    "example": "The theory was developed on the basis of years of research. 这一理论是在多年研究的基础上发展起来的。"
+  },
+  {
+    "word": "disappear",
+    "phonetic": "/ˌdɪsə'pɪə/",
+    "meaning": "vi. 不见，消失；不复存在，灭绝；（突然）离去；失踪，丢失",
+    "example": "The traditional way of life is slowly disappearing. 传统的生活方式正在慢慢消失。"
+  },
+  {
+    "word": "unlike",
+    "phonetic": "/ˌʌn'laɪk/",
+    "meaning": "prep. 不像…，和…不同；不像是…，非…的特点 a. 不同的，不相似的，相异的",
+    "example": "Unlike his brother, he enjoys getting up early. 和他哥哥不同，他喜欢早起。"
+  },
+  {
+    "word": "personality",
+    "phonetic": "/ˌpɜːsə'nælətɪ/",
+    "meaning": "n. 个性，性格；（能感染人的）性格，有个性的人",
+    "example": "She has a strong personality and always speaks her mind. 她个性很强，总是直言不讳。"
+  },
+  {
+    "word": "contrary",
+    "phonetic": "/'kɒntrərɪ/",
+    "meaning": "a. 相反的，对抗的；对方的；逆向的；[逻辑]矛盾的 n. [常作 the contrary] 相反，相反事物；对立面；[逻辑]反对命题",
+    "example": "There was no malice in her; on the contrary, she was very kind. 她并无恶意；恰恰相反，她人很好。"
+  },
+  {
+    "word": "proportion",
+    "phonetic": "/prə'pɔːʃən/",
+    "meaning": "n. 相称，协调，均衡，调和；比，比例；份儿",
+    "example": "That means a higher proportion of what is in the sea is being caught, so the real difference between present and past is likely to be worse than the one recorded by changes in catch sizes. (2006年 Text 3) 这就意味着更高比例的海洋生物正在被捕捞，因此现在和过去之间的真正差异可能比用捕捞规模变化所记录的要更糟糕。"
+  },
+  {
+    "word": "democratic",
+    "phonetic": "/ˌdemə'krætɪk/",
+    "meaning": "a. 民主（主义的）；主张民主的",
+    "example": "If connections can be bought, a basic premise of democratic society—that all are equal in treatment by government—is undermined. (2017年 Text 4) 如果这种联系可以被购买，一个民主社会的基本前提——政府平等对待所有人——将遭到破坏。"
+  },
+  {
+    "word": "resource",
+    "phonetic": "/rɪ'sɔːs/",
+    "meaning": "n. 物力，财力，资源；（困难时需要的）慰藉；机智；谋略；可施",
+    "example": "We must use our natural resources wisely. 我们必须明智地利用自然资源。"
+  },
+  {
+    "word": "remark",
+    "phonetic": "/rɪ'mɑːk/",
+    "meaning": "v. 谈到，说起 n. 评论，意见；注意",
+    "example": "His remark about the project caused a lot of discussion. 他关于这个项目的评论引起了大量讨论。"
+  },
+  {
+    "word": "generate",
+    "phonetic": "/'dʒenəreɪt/",
+    "meaning": "vt. 使存在；引起；导致，招来；发电",
+    "example": "There is a great deal of this kind of nonsense in the medical journals which, when taken up by broadcasters and the lay press, generates both health scares and short-lived dietary enthusiasms. (2019年 Part C) 这种评论在医学杂志上不胜枚举，一旦被广播和非专业新闻出版社采用，既会对健康造成威胁又会带来短暂的饮食狂热。"
+  },
+  {
+    "word": "payment",
+    "phonetic": "/'peɪmənt/",
+    "meaning": "n. 支付，付款；已（应）支付的金额",
+    "example": "Payment must be made in advance for the course. 这门课程必须提前付款。"
+  },
+  {
+    "word": "inevitable",
+    "phonetic": "/ɪn'evɪtəbl/",
+    "meaning": "a. 不可避免的，必然发生的；照例必有的，惯常的",
+    "example": "Conflict is inevitable in any relationship. 在任何关系中冲突都是不可避免的。"
+  },
+  {
+    "word": "gender",
+    "phonetic": "/'dʒendə/",
+    "meaning": "n. 性，性别",
+    "example": "The report examines gender differences in education. 该报告考察了教育中的性别差异。"
+  },
+  {
+    "word": "poverty",
+    "phonetic": "/'pɒvətɪ/",
+    "meaning": "n. 贫穷，贫困；缺少，贫乏",
+    "example": "Millions of people still live in poverty around the world. 全世界仍有数百万人生活在贫困中。"
+  },
+  {
+    "word": "efficiency",
+    "phonetic": "/ɪ'fɪʃənsɪ/",
+    "meaning": "n. 效能，效率，功效",
+    "example": "We were most impressed with your efficiency. 你的效率给我们留下很深刻的印象。"
+  },
+  {
+    "word": "rely",
+    "phonetic": "/rɪ'laɪ/",
+    "meaning": "v. 信任，信赖；依靠，依赖",
+    "example": "Most Americans rely on social media to check daily headlines. Yet as distrust has risen toward all media, people may be starting to beef up their media literacy skills. (2018年 Text 2) 大多数美国人依靠社交媒体来查看每日新闻头条。然而，随着人们对所有媒体的不信任感逐渐增加，他们可能会开始加强自己的媒介素养技能。"
+  },
+  {
+    "word": "optimistic",
+    "phonetic": "/ˌɒptɪ'mɪstɪk/",
+    "meaning": "a. 乐观（主义）的",
+    "example": "Consumers seem only mildly concerned, not panicked, and many say they remain optimistic about the economy's long-term prospects, even as they do some modest belt-tightening. (2004年 Text 3) 消费者似乎只是稍有担忧，并没有恐慌，很多人说他们仍然对经济的长期前景感到乐观，即使他们要稍微勒紧裤腰带。"
+  },
+  {
+    "word": "blueprint",
+    "phonetic": "/'bluːprɪnt/",
+    "meaning": "n. 蓝图，设计图；计划大纲 vt. 为…制蓝图；为…制订计划",
+    "example": "The architects are drawing up a blueprint for the new building. 建筑师们正在为这座新大楼绘制蓝图。"
+  },
+  {
+    "word": "estimate",
+    "phonetic": "/'estɪmeɪt/",
+    "meaning": "v. 估计，估价 n. 估计，估价",
+    "example": "Their methods do not attempt to estimate the actual biomass (the amount of living biological matter) of fish species in particular parts of the ocean, but rather changes in that biomass over time. (2006年 Text 3) 他们的方法不是试图确切估计在特定海域中鱼类的生物量（活生物物种的数量），而是估算随着时间推移这些生物量的变化。"
+  },
+  {
+    "word": "mere",
+    "phonetic": "/mɪə/",
+    "meaning": "a. 仅仅的，只不过；小的，轻微的；纯粹的",
+    "example": "It was a mere suggestion, not an order. 这只是一个建议，不是命令。"
+  },
+  {
+    "word": "prior",
+    "phonetic": "/'praɪə/",
+    "meaning": "a. 在前的，在先的，居先的；优先的",
+    "example": "In 1998 immigrants were 9.8 percent of population; in 1900, 13.6 percent. In the 10 years prior to 1990, 3.1 immigrants arrived for every 1,000 residents; in the 10 years prior to 1890, 9.2 for every 1,000. (2006年 Text 1) 1998年移民占人口总数的9.8%，1900年占13.6%。在1990年前的10年中，每1000个居民就有3.1个移民；在1890年前的10年中，这一数字为9.2。"
+  },
+  {
+    "word": "sample",
+    "phonetic": "/'sɑːmpl/",
+    "meaning": "n. 样品，实例；试用品 vt. 抽样调查；品尝 a. 作为代表或范例的",
+    "example": "We took a sample of water from the river for testing. 我们从河里取了水样进行检测。"
+  },
+  {
+    "word": "distinguish",
+    "phonetic": "/dɪ'stɪŋgwɪʃ/",
+    "meaning": "v. 辨别，分清，把…加以区别；使具有特色；使杰出；辨认出，听清",
+    "example": "Some people find it difficult to distinguish right from wrong. 一些人认为很难辨别对与错。"
+  },
+  {
+    "word": "capable",
+    "phonetic": "/'keɪpəbl/",
+    "meaning": "a. 有能力的，有才能的",
+    "example": "Gilbert's own interest in new music has been widely noted: Alex Ross, a classical-music critic, has described him as a man who is capable of turning the Philharmonic into \"a markedly different, more vibrant organization.\" (2011年 Text 1) 吉尔伯特自己对新音乐的兴趣广为人知：一位古典音乐评论家阿莱克斯·罗斯把吉尔伯特描述成能将爱乐乐团打造成\"卓尔不群且富有生气的团体\"的人。"
+  },
+  {
+    "word": "application",
+    "phonetic": "/ˌæplɪ'keɪʃən/",
+    "meaning": "n. 申请，申请书；施用，敷用，涂抹；敷用物；生效，实施；应用，运用",
+    "example": "The application of new technology has improved production. 新技术的应用提高了生产效率。"
+  },
+  {
+    "word": "economics",
+    "phonetic": "/ˌiːkə'nɒmɪks/",
+    "meaning": "n. 经济学；（国家的）经济状况，经济（因素）",
+    "example": "He studied economics at university before becoming a banker. 他在大学学习经济学，后来成为银行家。"
+  },
+  {
+    "word": "propose",
+    "phonetic": "/prə'pəʊz/",
+    "meaning": "vt. 提议，建议，提出…计划，打算；（通常指男子）向…求婚",
+    "example": "In December 2010 America's Federal Trade Commission (FTC) proposed adding a \"do not track\" (DNT) option to internet browsers, so that users could tell advertisers that they did not want to be followed. (2013年 Text 2) 2010年12月，美国联邦贸易委员会建议增加\"不追踪\"互联网浏览器的选项，以便用户可以告知广告商他们不想被追踪。"
+  },
+  {
+    "word": "civilization",
+    "phonetic": "/ˌsɪvəlaɪ'zeɪʃən/",
+    "meaning": "n. 文明，文明阶段；文明国家（或民族）；开化，教化；教养",
+    "example": "Ancient Egypt was one of the earliest civilizations in the world. 古埃及是世界上最早的文明之一。"
+  },
+  {
+    "word": "promote",
+    "phonetic": "/prə'məʊt/",
+    "meaning": "vt. 提升，擢升（某人）；筹划，发起，创立；推销（货物等）",
+    "example": "What Washington does—or doesn't do—to promote alternative energy may mean less and less at a time of global shift in thought. (2018年英语二 Text 2) 无论华盛顿在对鼓励选择其他可替代能源上采取或者不采取何种行动可能在全球思维转变的时代所起到的作用越来越少。"
+  },
+  {
+    "word": "circuit",
+    "phonetic": "/'sɜːkɪt/",
+    "meaning": "n. 巡回，环形；迂回路线；电路，线路，线路图；巡回审判",
+    "example": "The Federal Circuit's action comes in the wake of a series of recent decisions by the Supreme Court that has narrowed the scope of protections for patent holders. (2010年 Text 2) 最高法庭最近发布一系列判决，对专利持有者的保护范围进行限制和缩小；紧随其后，联邦巡回法院做出了以上判决。"
+  },
+  {
+    "word": "dominate",
+    "phonetic": "/'dɒmɪneɪt/",
+    "meaning": "v. 支配，统治，操纵；在…拥有最重要的地位，居…之首；俯视",
+    "example": "The functioning of the market is based on flexible trends dominated by potential buyers. (2010年 Part B) 市场的功能是基于由潜在买家主导的灵活趋势。"
+  },
+  {
+    "word": "trace",
+    "phonetic": "/treɪs/",
+    "meaning": "vt. 跟踪，追踪；追溯，追查；探求…的轨迹，探索…的发展 n. 踪迹，痕迹",
+    "example": "Here, Darwinism seems to offer justification, for if all humans share common origins it seems reasonable to suppose that cultural diversity could also be traced to more constrained beginnings. (2012年 Part C) 在此，达尔文学说似乎给出了合理化的解释，这是因为如果整个人类拥有相同的起源，那么我们就有理由认为，文化的多样性同样也可以追溯到更为具体的开端。"
+  },
+  {
+    "word": "bench",
+    "phonetic": "/bentʃ/",
+    "meaning": "n. 长凳，长椅；法官，法官席",
+    "example": "The old man sat on a park bench feeding the birds. 老人坐在公园长椅上喂鸟。"
+  },
+  {
+    "word": "underline",
+    "phonetic": "/ˌʌndə'laɪn/",
+    "meaning": "vt. 在…之下画线；加强，强调，使突出；预告 n. 划在词下面的线",
+    "example": "This alone demonstrates that the television business is not an easy world to survive in, a fact underlined by statistics that show that out of eighty European television networks, no less than 50% took a loss in 1989. (2005年 Part C) 这一点就足以表明，要在电视行业生存下来并非易事，统计数字尤其说明了这一事实，在80家欧洲电视网中，多达一半在1989年亏损。"
+  },
+  {
+    "word": "pursuit",
+    "phonetic": "/pə'sjuːt/",
+    "meaning": "n. 追赶；工作；追求",
+    "example": "The pursuit of happiness is a fundamental human right. 追求幸福是一项基本人权。"
+  },
+  {
+    "word": "publication",
+    "phonetic": "/ˌpʌblɪ'keɪʃən/",
+    "meaning": "n. 发表，公布；出版，出版日期；出版物，书刊",
+    "example": "To read such books today is to marvel at the fact that their learned contents were once deemed suitable for publication in general-circulation dailies. (2010年 Text 1) 今天若来阅读这些书，会不禁诧异于这样一个事实：这些学术型的内容曾被认为适合刊登在面向普通读者发行的日报上。"
+  },
+  {
+    "word": "oppose",
+    "phonetic": "/ə'pəʊz/",
+    "meaning": "vt. 反对，反抗；相反",
+    "example": "A sacred place of peace, however crude it may be, is a distinctly human need, as opposed to shelter, which is a distinctly animal need. (2013年 Part B) 它是一个和平的圣地，不管它有多么粗陋，但它明显是一种人类的需求，与收容所明显是一种动物的需求。"
+  },
+  {
+    "word": "transform",
+    "phonetic": "/træns'fɔːm/",
+    "meaning": "vt. 改变，使转化；使改变性质；使改变性情 vi. 变形，改观；改变；转换",
+    "example": "During the past generation, the American middle-class family that once could count on hard work and fair play to keep itself financially secure had been transformed by economic risk and new realities. (2007年 Text 3) 在上一代人中，美国中产阶级家庭原本依靠努力工作和公平竞争就能保持稳定的经济状况，如今因经济风险和新的现实状况而发生了变化。"
+  },
+  {
+    "word": "substantial",
+    "phonetic": "/səb'stænʃəl/",
+    "meaning": "a. 大量的；坚固的",
+    "example": "The project requires a substantial amount of money. 这个项目需要大量资金。"
+  },
+  {
+    "word": "scientific",
+    "phonetic": "/ˌsaɪən'tɪfɪk/",
+    "meaning": "a. 科学的，适于科学原则的；需要专门技术的",
+    "example": "The study was conducted using strict scientific methods. 该研究采用严格的科学方法进行。"
+  },
+  {
+    "word": "regulate",
+    "phonetic": "/'regjʊleɪt/",
+    "meaning": "vt.（尤指规章）管理；校准，调整（机器）",
+    "example": "Who is going to supervise, regulate and operate as lender of last resort with the gigantic banks that are being created? (2001年 Text 4) 谁来充当最终的借贷者，来监督、规范和运营正在出现的特大银行呢？"
+  },
+  {
+    "word": "conservative",
+    "phonetic": "/kən'sɜːvətɪv/",
+    "meaning": "a. 保守的，守旧的；谨慎的 n. 保守主义者，小心谨慎者；防腐剂",
+    "example": "He has a conservative attitude towards change. 他对变革持保守态度。"
+  },
+  {
+    "word": "deserve",
+    "phonetic": "/dɪ'zɜːv/",
+    "meaning": "vt. 应受，应得，值得",
+    "example": "You deserve a rest after all that hard work. 辛苦劳累那么久，你该休息一下。"
+  },
+  {
+    "word": "desirable",
+    "phonetic": "/dɪ'zaɪərəbl/",
+    "meaning": "a. 可取的，称心的，理想的；有性感魅力的",
+    "example": "A good location is highly desirable for any business. 对任何企业来说，优越的地理位置都是非常理想的。"
+  },
+  {
+    "word": "crude",
+    "phonetic": "/kruːd/",
+    "meaning": "a. 天然的，未加工的；粗鲁的；粗制的；初步的；不加修饰的 n. 原油",
+    "example": "The country exports millions of barrels of crude oil every year. 该国每年出口数百万桶原油。"
+  },
+  {
+    "word": "technique",
+    "phonetic": "/tek'niːk/",
+    "meaning": "n. 技巧，技术",
+    "example": "The artist has developed a unique painting technique. 这位艺术家发展出了一种独特的绘画技法。"
+  },
+  {
+    "word": "sympathy",
+    "phonetic": "/'sɪmpəθɪ/",
+    "meaning": "n. 同情，同情心；赞同，共鸣；积极支持；和谐",
+    "example": "Your humor must be relevant to the audience and should help to show them that you are one of them or that you understand their situation and are in sympathy with their point of view. (2002年 Text 1) 你的幽默必须与听众有关系，应该有助于向他们表明你是他们中的一员，或者你了解他们的处境并赞同他们的观点。"
+  },
+  {
+    "word": "anxiety",
+    "phonetic": "/æŋ'zaɪətɪ/",
+    "meaning": "n. 担心，忧虑，焦急，惶恐不安；令人担心（或焦虑）的事；急切心情",
+    "example": "She felt a lot of anxiety before the final exam. 期末考试前她感到非常焦虑。"
+  },
+  {
+    "word": "productive",
+    "phonetic": "/prə'dʌktɪv/",
+    "meaning": "a. 多产的，丰饶的；生产（成品或财富）的，生产性的",
+    "example": "I would not go that far. Energetic people now routinely work through their 60s and beyond, and remain dazzlingly productive. (2003年 Text 4) 我不会把话说得那么极端，毕竟现在精力充沛的人通常能工作到60多岁甚至更久，并仍然具有惊人的创造力。"
+  },
+  {
+    "word": "possess",
+    "phonetic": "/pə'zes/",
+    "meaning": "vt. 拥有，占有，具有；（指感情或想法）迷住，支配",
+    "example": "Absolute terror possessed her. 她恐惧到了极点。"
+  },
+  {
+    "word": "abandon",
+    "phonetic": "/ə'bændən/",
+    "meaning": "vt. 舍弃，放弃，背弃，遗弃，抛弃 n. 放任，放纵",
+    "example": "With economic growth has come centralization; fully 76 percent of Japan's 119 million citizens live in cities where community and the extended family have been abandoned in favor of isolated, two generation households. (2000年 Text 4) 随着经济的增长，出现了集中化：日本全国1.19亿公民，其中整整76%的人口定居城市里，在这里，原来的社区和多代同堂的大家庭已被摒弃，取而代之的是与外界疏于往来、只由两代人组成的核心家庭。"
+  },
+  {
+    "word": "necessity",
+    "phonetic": "/nə'sesətɪ/",
+    "meaning": "n. 必需品；必要（性）；（迫切）需要",
+    "example": "Food and water are basic necessities of life. 食物和水是生活的基本必需品。"
+  },
+  {
+    "word": "crisis",
+    "phonetic": "/'kraɪsɪs/",
+    "meaning": "n. 危机，紧要关头；决定性时刻，转折点",
+    "example": "The government is trying to solve the financial crisis. 政府正试图解决金融危机。"
+  },
+  {
+    "word": "unemployment",
+    "phonetic": "/ˌʌnɪm'plɒɪmənt/",
+    "meaning": "n. 失业人数，失业率；失业（状态）",
+    "example": "Unemployment has risen sharply since the economic crisis began. 自经济危机开始以来，失业率急剧上升。"
+  },
+  {
+    "word": "incident",
+    "phonetic": "/'ɪnsɪdənt/",
+    "meaning": "n.（尤指不平常的）事件；严重（暴力）事件",
+    "example": "The incident was reported to the police immediately. 该事件立即被报告给了警方。"
+  },
+  {
+    "word": "contribute",
+    "phonetic": "/kən'trɪbjuːt/",
+    "meaning": "v. 捐款，捐献；投（稿）；提供",
+    "example": "It does not include important factors such as environmental quality or education outcomes — all things that contribute to a person's sense of well-being. (2017年 Text 3) 它并没有将一些重要因素涵盖在内，如环境质量与教育成果，而这些都是有助于人们获得幸福感的条件。"
+  },
+  {
+    "word": "colleague",
+    "phonetic": "/'kɒliːg/",
+    "meaning": "n. 同事，同僚",
+    "example": "She discussed the plan with her colleagues before the meeting. 会前她与同事们讨论了该计划。"
+  },
+  {
+    "word": "sensitive",
+    "phonetic": "/'sensɪtɪv/",
+    "meaning": "a. 敏感的，易感受的；感觉敏锐的；感情脆弱的，易受伤害的",
+    "example": "Surely it should be obvious to the dimmest executive that trust, that most valuable of economic assets, is easily destroyed and hugely expensive to restore — and that few things are more likely to destroy trust than a company letting sensitive personal data get into the wrong hands. (2007年 Text 4) 甚至连最愚笨的管理人员也必须清楚地知道：信任，这个经济资产中最有价值的东西，很容易遭到破坏而恢复起来代价高昂；没有什么比让公司敏感的个人机密信息落入别有用心的人手中更能破坏信任的了。"
+  },
+  {
+    "word": "characterize",
+    "phonetic": "/'kærɪktəraɪz/",
+    "meaning": "vt. 描绘特性；成为…的特征，以…为特征；刻画…的性格",
+    "example": "Since the days of Aristotle, a search for universal principles has characterized the scientific enterprise. (2012年 Part C) 自亚里士多德时代以来，科学探索的主要特点是寻求普遍规律。"
+  },
+  {
+    "word": "worth",
+    "phonetic": "/wɜːθ/",
+    "meaning": "a. 值…的，价值…的；值得 n. 价值，作用；价格；个人价值，长处",
+    "example": "One could interpret much of the work of Beethoven by saying that suffering is inevitable, but the courage to fight it renders life worth living. (2014年 Part C) 人们会将贝多芬的很多作品解释为——痛苦是难免的，但是与痛苦抗争的勇气使生活有价值。"
+  },
+  {
+    "word": "so-called",
+    "phonetic": "/ˌsəʊ'kɔːld/",
+    "meaning": "a. 所谓的；通常所说的",
+    "example": "The so-called expert turned out to know very little about the subject. 这位所谓的专家其实对这个主题知之甚少。"
+  },
+  {
+    "word": "contribution",
+    "phonetic": "/ˌkɒntrɪ'bjuːʃən/",
+    "meaning": "n. 捐款，捐赠（物）；贡献，促成作用；所投的稿件；分担，分担额",
+    "example": "Everyone's contribution is important to the success of the team. 每个人的贡献对团队的成功都很重要。"
+  },
+  {
+    "word": "enhance",
+    "phonetic": "/ɪn'hɑːns/",
+    "meaning": "vt. 提高，增加，增强 vi.（价格等）上涨，升值",
+    "example": "Yet bank shares rose and the changes enhance what one lobby group politely calls \"the use of judgment by management.\" (2010年 Text 4) 然而，银行股票上涨了，这些变化更加深了被游说团称为\"管理层的判断作用\"的客气说法。"
+  },
+  {
+    "word": "ideal",
+    "phonetic": "/aɪ'dɪəl/",
+    "meaning": "a. 理想的，完美的；很合适的；想象中的，空想的，不切实际的 n. 理想",
+    "example": "The New England colonies were the scenes of important episodes in the pursuit of widely understood ideals of civility and virtuosity. (2009年 Text 4) 新英格兰殖民地成为追求广泛认可的礼仪和技艺理想的重要事件的发生地。"
+  },
+  {
+    "word": "appeal",
+    "phonetic": "/ə'piːl/",
+    "meaning": "vi. 呼吁，强烈请求；诉诸；上诉；有感染力 n. 强烈请求，恳求；呼吁；上诉，申诉；吸引力，感染力",
+    "example": "If the study of law is beginning to establish itself as part and parcel of a general education, its aims and methods should appeal directly to journalism educators. (2007年 Part C) 如果有关法律的研究正在开始成为普通教育的重要组成部分，那么它的目标和方法应该会立刻吸引新闻学教育者。"
+  },
+  {
+    "word": "subtle",
+    "phonetic": "/'sʌtl/",
+    "meaning": "a. 微妙的；巧妙的；敏锐的；精巧的",
+    "example": "There is a subtle difference between the two proposals. 这两项提案之间有微妙的差别。"
+  },
+  {
+    "word": "overall",
+    "phonetic": "/ˌəʊvər'ɔːl/",
+    "meaning": "a. 总体的，全面的，综合的；全部的 ad. 总的来说 n. 工装裤，工作服",
+    "example": "Overall, Europe's wholesale market for food and drink is growing at the same sluggish pace as the retail market, but the figures, when added together, mask two opposing trends. (2010年 Part B) 总体而言，欧洲的食品和饮料批发市场正在和以同样缓慢的速度增长，但这些数字加在一起掩盖了两种对立的趋势。"
+  },
+  {
+    "word": "convey",
+    "phonetic": "/kən'veɪ/",
+    "meaning": "vt. 传播，传递；运送，输送；表达，表示；[法律]转让（财产等）",
+    "example": "Words cannot always convey how we truly feel. 语言并不总能表达我们真实的感受。"
+  },
+  {
+    "word": "compensate",
+    "phonetic": "/'kɒmpenseɪt/",
+    "meaning": "v. 补偿，赔偿，弥补，抵消；酬报",
+    "example": "Nothing can compensate for the loss of one's health. 一个人健康的失去是无法弥补的。"
+  },
+  {
+    "word": "strengthen",
+    "phonetic": "/'streŋθən/",
+    "meaning": "v. 加强；巩固，使强壮",
+    "example": "Conversations are links, which means when you have a conversation with a new person a link gets formed and every conversation you have after that moment will strengthen the link. (2018年英语二 Part B) 交谈即联系，这意味着当你与新人交谈时，一种联系就会形成，而每一次交谈之后，都会加强这种联系。"
+  },
+  {
+    "word": "independence",
+    "phonetic": "/ˌɪndɪ'pendəns/",
+    "meaning": "n. 独立；自主，自立",
+    "example": "The country gained independence from colonial rule in 1960. 该国于1960年从殖民统治中获得独立。"
+  },
+  {
+    "word": "democracy",
+    "phonetic": "/dɪ'mɒkrəsɪ/",
+    "meaning": "n. 民主，民主政治；民主政体，民主国家；民主精神",
+    "example": "Without the ability to think critically, to defend their ideas and understand the ideas of others, they cannot fully participate in our democracy. (2004年 Text 4) 如果他们不能够批判地思考、捍卫自己的思想和理解他人的观点，他们就不能够完全参与到我们的民主生活当中。"
+  },
+  {
+    "word": "epidemic",
+    "phonetic": "/ˌepɪ'demɪk/",
+    "meaning": "n. 流行性传染病，流行病；流行",
+    "example": "In their recent work, however, some researchers have come up with the finding that influentials have far less impact on social epidemics than is generally supposed. (2010年 Text 3) 但是，一些研究者在他们最近的研究中发现，名人对于社会流行的影响力远不像一般人所认为的那样大。"
+  },
+  {
+    "word": "leadership",
+    "phonetic": "/'liːdəʃɪp/",
+    "meaning": "n. 领导，领导层；领导力",
+    "example": "Strong leadership is essential during times of crisis. 在危机时期，强有力的领导至关重要。"
+  },
+  {
+    "word": "severe",
+    "phonetic": "/sɪ'vɪə/",
+    "meaning": "a. 苛刻的；难熬的；朴素的，不加修饰的",
+    "example": "The storm caused severe damage to the coastal area. 暴风雨给沿海地区造成了严重破坏。"
+  },
+  {
+    "word": "artificial",
+    "phonetic": "/ˌɑːtɪ'fɪʃəl/",
+    "meaning": "a. 人造的，人工的；虚假的；人为的",
+    "example": "At night, scan the horizon for artificial light sources such as fires and streetlights, then walk toward the glow to let your eyes adjust to the light pollution. (2019年 Use of English) 夜间，扫描地平线寻找人类发出的光的踪迹，比如篝火或街灯，然后走向这些光聚集的地方。"
+  },
+  {
+    "word": "exposure",
+    "phonetic": "/ɪk'spəʊʒə/",
+    "meaning": "n. 暴露，显露；（身体）暴露在户外；揭发；接触",
+    "example": "Prolonged exposure to sunlight can damage your skin. 长时间暴露在阳光下会损伤皮肤。"
+  },
+  {
+    "word": "temperature",
+    "phonetic": "/'temprɪtʃə/",
+    "meaning": "n. 气温，温度；发烧",
+    "example": "The temperature dropped sharply after sunset. 日落后气温骤降。"
+  },
+  {
+    "word": "delivery",
+    "phonetic": "/dɪ'lɪvərɪ/",
+    "meaning": "n. 传送，递送；交付的货物；分娩；演说的风格（或方式）",
+    "example": "We offer free delivery on orders over 100 yuan. 订单满100元我们提供免费配送。"
+  },
+  {
+    "word": "storage",
+    "phonetic": "/'stɔːrɪdʒ/",
+    "meaning": "n. 贮存，贮藏；储存信息；储藏处，仓库",
+    "example": "The warehouse has storage space for thousands of boxes. 这个仓库有容纳数千个箱子的储存空间。"
+  },
+  {
+    "word": "rarely",
+    "phonetic": "/'reəlɪ/",
+    "meaning": "ad. 不常，很少，难得",
+    "example": "Growth, which rarely continues beyond the age of 20, demands calories and nutrients — notably, protein — to feed expanding tissues. (2008年 Text 3) 20岁之后身高就很少增长；身高的增长需要能量和营养，尤其是蛋白质，来满足生长组织的需要。"
+  },
+  {
+    "word": "efficient",
+    "phonetic": "/ɪ'fɪʃənt/",
+    "meaning": "a. 有效率的；（直接）生效的；能干的；（因省钱、省时或省力等而）收效大的",
+    "example": "The new machine is much more efficient than the old one. 这台新机器比旧机器效率高得多。"
+  },
+  {
+    "word": "insurance",
+    "phonetic": "/ɪn'ʃʊərəns/",
+    "meaning": "n. 保险；保险费；保险业；保障，安全保证",
+    "example": "Car insurance is required by law in most countries. 在大多数国家，汽车保险是法律要求的。"
+  },
+  {
+    "word": "revenue",
+    "phonetic": "/'revənjuː/",
+    "meaning": "n. 国家财政收入，税收；总收入，收益",
+    "example": "\"Each year the physical presence rule becomes further removed from economic reality and results in significant revenue losses to the States,\" he wrote in an opinion joined by four other justices. (2019年 Text 4) 每年，实体存在规则都进一步脱离经济现实，给各州带来巨大的收入损失，他在一份由其他四位法官共同拟定的意见中写道。"
+  },
+  {
+    "word": "priority",
+    "phonetic": "/praɪ'ɒrɪtɪ/",
+    "meaning": "n.（地点、时间）居先，在前；优先（权），优先考虑（照顾）的事",
+    "example": "Safety should always be the top priority in the workplace. 工作场所安全始终应是头等大事。"
+  },
+  {
+    "word": "injury",
+    "phonetic": "/'ɪndʒərɪ/",
+    "meaning": "n. 伤害，损害",
+    "example": "He suffered a serious injury during the football match. 他在足球比赛中受了重伤。"
+  },
+  {
+    "word": "initial",
+    "phonetic": "/ɪ'nɪʃəl/",
+    "meaning": "a. 最初的，开始的 n. 大写首字母 vt. 用姓名首字母签名，草签",
+    "example": "For a social epidemic to occur, however, each person so affected must then influence his or her own acquaintances, who must in turn influence theirs, and so on; and just how many others pay attention to each of these people has little to do with the initial influential. (2010年 Text 3) 某种社会潮流的形成需要每个受影响的人影响他们的朋友，而这些被影响的人反过来影响他们认识的人，如此循环下去；有多少人注意到这些人，与最开始的影响者毫无关系。"
+  },
+  {
+    "word": "behalf",
+    "phonetic": "/bɪ'hɑːf/",
+    "meaning": "n. 利益；维护；支持",
+    "example": "Within companies, the right compensation design can provide incentives for executives to think beyond their own time at the company and on behalf of all stakeholders. (2019年 Text 1) 在公司内部，恰当的薪酬设计能激励高管注重长久规划、全体股东而非仅限于自己的任期或既得利益。"
+  },
+  {
+    "word": "assemble",
+    "phonetic": "/ə'sembl/",
+    "meaning": "vi. 集合，聚集 vt. 集合；召集；装配",
+    "example": "Now that you have developed a topic into a tentative thesis, you can assemble your notes and begin to flesh out whatever outline you have made. (2008年 Part B) 既然已经将一个主题拓展成一篇临时性的论文，你就可以整合笔记内容，丰富自己拟定的提纲。"
+  },
+  {
+    "word": "household",
+    "phonetic": "/'haʊshəʊld/",
+    "meaning": "n. 家人 a. 家庭的，家务的，家用的；家喻户晓的",
+    "example": "This will make your name a household word. 这将使你一举成名。"
+  },
+  {
+    "word": "impact",
+    "phonetic": "/'ɪmpækt/",
+    "meaning": "n. 冲击力，撞击力；（由思想、发明、事件等所造成的）影响，作用 vt. 产生影响",
+    "example": "If you're not convinced of the inherent value in taking a year off to explore academic interests, then consider its financial impact on future academic choices. (2017年英语二 Text 3) 如果你不相信休息一年去探索自己的真正兴趣是有价值的，那么可以考虑它在金钱上对未来学术选择的影响。"
+  },
+  {
+    "word": "skilled",
+    "phonetic": "/skɪld/",
+    "meaning": "a. 熟练的，有技能的；需要技能的",
+    "example": "The factory needs more skilled workers to operate the new equipment. 工厂需要更多熟练工人来操作新设备。"
+  },
+  {
+    "word": "modify",
+    "phonetic": "/'mɒdɪfaɪ/",
+    "meaning": "vt. 修改，更改；（语法上）修饰",
+    "example": "The design was modified to reduce production costs. 设计被修改以降低生产成本。"
+  },
+  {
+    "word": "assess",
+    "phonetic": "/ə'ses/",
+    "meaning": "vt. 估计，估算；评估，评价",
+    "example": "With Britain voting to leave the European Union, and GDP already predicted to slow as a result, it is now a timely moment to assess what he was referring to. (2017年 Text 3) 随着英国公投脱欧成真，其 GDP 增长已放缓，现在正是验证他这句话的时刻了。"
+  },
+  {
+    "word": "contemporary",
+    "phonetic": "/kən'tempərərɪ/",
+    "meaning": "a. 属同一时期的；同时的；当代的 n. 同代人，现代人",
+    "example": "The painting is typical of contemporary art. 这幅画是当代艺术的典型代表。"
+  },
+  {
+    "word": "elementary",
+    "phonetic": "/ˌelɪ'mentərɪ/",
+    "meaning": "a. 基本的，简单的，容易的；初步的，基础的",
+    "example": "The test covers elementary mathematics only. 这次测试只涉及基础数学。"
+  },
+  {
+    "word": "distinction",
+    "phonetic": "/dɪ'stɪŋkʃən/",
+    "meaning": "n. 区别，差别，不同；辨别；卓越，盛名；荣誉；奖赏",
+    "example": "We must draw a clear distinction between right and wrong. 我们必须明确区分是非。"
+  },
+  {
+    "word": "layer",
+    "phonetic": "/'leɪə/",
+    "meaning": "n. 层，层次",
+    "example": "There was a thin layer of dust on the bookshelf. 书架上有一层薄薄的灰尘。"
+  },
+  {
+    "word": "segment",
+    "phonetic": "/'segment/",
+    "meaning": "n. 部分，节 vt. 分割，（使）分裂",
+    "example": "International affiliates account for a fast-growing segment of production in economies that open up and welcome foreign investment. (2001年 Text 4) 在那些对外资开放的国家的经济中，国际分公司在经济生产中所占的份额也在快速增长。"
+  },
+  {
+    "word": "asset",
+    "phonetic": "/'æset/",
+    "meaning": "n. 资产；财产；优点，优势，长处",
+    "example": "His ability to speak several languages is a real asset. 他能说几种语言，这是一大优势。"
+  },
+  {
+    "word": "infrastructure",
+    "phonetic": "/'ɪnfrəˌstrʌktʃə/",
+    "meaning": "n. 基础设施；基础结构",
+    "example": "The government plans to invest more in transportation infrastructure. 政府计划加大对交通基础设施的投资。"
+  },
+  {
+    "word": "appearance",
+    "phonetic": "/ə'pɪərəns/",
+    "meaning": "n. 出现，呈现；到来，露面；出演；外貌，外表",
+    "example": "His sudden appearance surprised everyone at the party. 他的突然出现让聚会上的每个人都很惊讶。"
+  },
+  {
+    "word": "charge",
+    "phonetic": "/tʃɑːdʒ/",
+    "meaning": "n. 价钱，费用；定量装载物；（激情的）蕴含；负荷；[被托管的]人或物；管理；控告，指责；冲锋 v. 要价；装满；（使）充电；[精神上]承受压力；（使）承担义务；控告，指责；冲锋",
+    "example": "They could even be harmful, satisfying a need to have \"done our bit\" without ever progressing onto bigger, bolder, more effective actions — a kind of \"moral licensing\" that eases our concerns and stops us doing more and asking more of those in charge. (2019年英语二 Text 4) 这些呼吁甚至是有害的，让管理者满足于宣传\"保护环境，从小事做起\"，而不去考虑一些更大、更勇敢、更有效的行为。这些呼吁像是一种\"道德证书\"，会减轻我们对于环境的担忧，阻止我们采取更多的措施或向管理者提出更多要求。"
+  },
+  {
+    "word": "span",
+    "phonetic": "/spæn/",
+    "meaning": "n. 跨度，全长；时间跨度；范围 vt. 持续；横跨；包含",
+    "example": "The bridge spans the entire river. 这座桥横跨整条河流。"
+  },
+  {
+    "word": "criminal",
+    "phonetic": "/'krɪmɪnəl/",
+    "meaning": "n. 罪犯，犯人 a. 刑事的；犯罪的；罪过的；应受责备的，可耻的",
+    "example": "The criminal was finally caught by the police. 罪犯最终被警方抓获。"
+  },
+  {
+    "word": "restrict",
+    "phonetic": "/rɪ'strɪkt/",
+    "meaning": "vt. 限制，约束",
+    "example": "The new law restricts smoking in public places. 新法律限制在公共场所吸烟。"
+  },
+  {
+    "word": "derive",
+    "phonetic": "/dɪ'raɪv/",
+    "meaning": "vt. 取得，得到；溯源；推论出，引申出 vi. 起源，衍生",
+    "example": "\"Anthropology\" derives from the Greek words anthropos \"human\" and logos \"the study of.\" (2003年 Part B) \"Anthropology\" 来源于希腊语 anthropos（人类）和 logos（研究）。"
+  },
+  {
+    "word": "casual",
+    "phonetic": "/'kæʒjʊəl/",
+    "meaning": "a. 偶然的；临时的；随便的；非正式的",
+    "example": "The office has a casual dress code on Fridays. 这家办公室周五着装要求比较随意。"
+  },
+  {
+    "word": "unfortunately",
+    "phonetic": "/ʌn'fɔːtʃənətlɪ/",
+    "meaning": "ad. 不幸地，遗憾地；可惜；不巧",
+    "example": "Unfortunately, we missed the last bus home. 不幸的是，我们错过了回家的末班车。"
+  },
+  {
+    "word": "chemical",
+    "phonetic": "/'kemɪkəl/",
+    "meaning": "a. 化学的，化学上用的 n. 化学（制）品",
+    "example": "The factory produces chemicals used in medicine. 这家工厂生产医药用化学品。"
+  },
+  {
+    "word": "release",
+    "phonetic": "/rɪ'liːs/",
+    "meaning": "vt. 释放；使（新影片或唱片）上映或发行 n. 释放（令）；上映，发行",
+    "example": "When people place their trust in an individual or an institution, their brains release oxytocin, a hormone that produces pleasurable feelings and triggers the herding instinct that prompts humans to connect with one another. (2018年 Use of English) 当人们信任个人或机构时，他们的大脑会释放催产素，这种激素会产生愉悦的情绪，并触发群聚本能，促使人类彼此联系。"
+  },
+  {
+    "word": "interview",
+    "phonetic": "/'ɪntəvjuː/",
+    "meaning": "n. 面谈，面试；采访，访谈；（与提问者的）正式晤谈，接见 vt. 对（求职者、考生等）进行面试；采访",
+    "example": "She has an interview for the job next Monday. 她下周一有这份工作的面试。"
+  },
+  {
+    "word": "advanced",
+    "phonetic": "/əd'vɑːnst/",
+    "meaning": "a. 进步的，前进的；高级的，高等的；开明的；（病）晚期的",
+    "example": "In Europe, where forestry is ecologically more advanced, the non-commercial tree species are recognized as members of native forest community, to be preserved as such, within reason. (2010年 Part C) 在欧洲，林业在生态上更为发达。公益林木被认为是原始森林群落的组成部分，同样应该得到合理保护。"
+  },
+  {
+    "word": "authority",
+    "phonetic": "/ɔː'θɒrɪtɪ/",
+    "meaning": "n. 权力，职权；权威；[复数]当局；根据，理由；说服力",
+    "example": "The local authorities are responsible for road maintenance. 地方当局负责道路维护。"
+  },
+  {
+    "word": "permission",
+    "phonetic": "/pə'mɪʃən/",
+    "meaning": "n. 许可，准许，批准",
+    "example": "As a condition of receiving state approval for the sale, the company agreed to seek permission from state regulators to operate past 2012. (2012年 Text 2) 作为获得州政府对该交易批准的一个条件：安特吉公司同意2012年后对该核电站的继续经营征求州政府官员的同意。"
+  },
+  {
+    "word": "technology",
+    "phonetic": "/tek'nɒlədʒɪ/",
+    "meaning": "n. 科技；工艺学，工业技术，应用科学；技术设备，工艺方法",
+    "example": "Today is no different, with academics, writers, and activists once again warning that technology will be replacing human workers. (2017年英语二 Use of English) 现在也是如此，学者、作家和活动家再次警告人们技术将取代人类劳动。"
+  },
+  {
+    "word": "display",
+    "phonetic": "/dɪs'pleɪ/",
+    "meaning": "v. 陈列，展出，展示；炫耀，夸示；显露，流露（感情）；显示，表现（能力） n. 陈列，展览；表现，炫耀；陈列品，展览品",
+    "example": "搭配 at/in one's display 任某人处理；供某人使用，由某人支配。The range of clothing and accessories on display was impressive. 展示的服装和配饰令人印象深刻。"
+  },
+  {
+    "word": "attribute",
+    "phonetic": "/ə'trɪbjuːt/",
+    "meaning": "vt. 把…归因于；被认为是… n. 品质，属性，特征；象征，标志",
+    "example": "Some attributed virtually every important cultural achievement to the inventions of a few, especially gifted peoples that, according to diffusionists, then spread to other cultures. (2009年 Part B) 有些人类学家认为几乎每一项重要的文化成就都是少数特别有天赋的民族的发明创造。根据传播论者的看法，这些发明后来传播到其他的文化中。"
+  },
+  {
+    "word": "collection",
+    "phonetic": "/kə'lekʃən/",
+    "meaning": "n. 收集，采集；收藏品；募捐；聚集，大量",
+    "example": "搭配 a collection of 成堆的，一批。He has a large collection of rare books. 他收藏了大量珍本书籍。"
+  },
+  {
+    "word": "elite",
+    "phonetic": "/eɪ'liːt/",
+    "meaning": "n. 精英，尖子；上层人士，掌权人物，实力集团 a. 杰出的，精英的，精锐的",
+    "example": "The elite of the business world attended the conference. 商界精英出席了这次会议。"
+  },
+  {
+    "word": "academic",
+    "phonetic": "/ˌækə'demɪk/",
+    "meaning": "a. 学校的，学院的；学术的，学业的；纯理论的 n. 高等院校教师；高级科研人员；学者",
+    "example": "Professionalism has turned the acquisition of a doctoral degree into a prerequisite for a successful academic career: as late as 1969 a third of American professors did not possess one. (2011年 Part B) 这种专业化使获得博士学位成为学术生涯成功的必要条件：一直到1969年美国教授中三分之一都没有博士学位。"
+  },
+  {
+    "word": "enlarge",
+    "phonetic": "/ɪn'lɑːdʒ/",
+    "meaning": "v. 扩大，扩充，扩展；放大",
+    "example": "They plan to enlarge the kitchen by extending it into the garden. 他们计划把厨房扩大到花园里。"
+  },
+  {
+    "word": "parallel",
+    "phonetic": "/'pærəlel/",
+    "meaning": "a. 平行的，并行的；同类的；同时发生的（完成的） n. 平行线（面）；极相似的人（事物）；相似（之处） v. 与…相似；比得上，与…匹敌",
+    "example": "On the other, it links these concepts to everyday realities in a manner which is parallel to the links journalists forge on a daily basis as they cover and comment on the news. (2007年 Part C) 另一方面，这一学科把这些概念结合到日常生活中，这与新闻记者每天报道和评论新闻的做法是相同的。"
+  },
+  {
+    "word": "complicated",
+    "phonetic": "/'kɒmplɪkeɪtɪd/",
+    "meaning": "a. 复杂的，难懂的；结构复杂的",
+    "example": "The instructions are too complicated for me to follow. 这些说明太复杂，我看不懂。"
+  },
+  {
+    "word": "administration",
+    "phonetic": "/ədˌmɪnɪ'streɪʃən/",
+    "meaning": "n. 管理，经营；行政，行政职责；管理部门，行政机关，政府",
+    "example": "If the administration won't take the legislative initiative, Congress should help to begin fashioning conservation measures. (2005年 Text 2) 如果政府不争取立法上的主动权，国会就应当开始帮助制定保护措施。"
+  },
+  {
+    "word": "literature",
+    "phonetic": "/'lɪtərɪtʃə/",
+    "meaning": "n. 文学；文学作品；文献；著作",
+    "example": "He is well-read in English literature. 他通晓英国文学。"
+  },
+  {
+    "word": "lecture",
+    "phonetic": "/'lektʃə/",
+    "meaning": "n. 演讲，讲课；冗长的训诫，责备 v. 讲课；责备，训诫",
+    "example": "It was a shame for me to be lectured in front of the whole class. 当着整个班级的面被训斥一顿，真让我感到羞辱。"
+  },
+  {
+    "word": "desperate",
+    "phonetic": "/'despərət/",
+    "meaning": "a. 不顾一切的，孤注一掷的；极向往的，极渴望的，危急的",
+    "example": "Desperate Housewives was once a hugely popular American TV series. 美国连续剧《绝望主妇》曾经红极一时。"
+  },
+  {
+    "word": "credit",
+    "phonetic": "/'kredɪt/",
+    "meaning": "n. 信贷，信用度；信誉；存款数额；学分；信任，信任；存入账户；归功于；为…赢得荣誉",
+    "example": "Meanwhile, the theft of information about some 40 million credit-card accounts in America... (2007年 Text 4) 同时，美国有4000万的信用卡信息遭盗窃……"
+  },
+  {
+    "word": "preference",
+    "phonetic": "/'prefərəns/",
+    "meaning": "n.（两者之中）较喜欢的东西，偏爱；（尤指商）优待；优先权",
+    "example": "The first and more important is the consumer's growing preference for eating out. (2010年 Part B) 首要也是最重要的是消费者越来越喜欢外出就餐。"
+  },
+  {
+    "word": "deprive",
+    "phonetic": "/dɪ'praɪv/",
+    "meaning": "vt. 剥夺，夺去，使丧失",
+    "example": "Today's double-income families are at greater financial risk in that they are deprived of unemployment or disability insurance. (2007年 Text 3) 今天的双职工家庭处于更高财务风险之中，因为他们没有失业保险或丧失工作能力保险。"
+  },
+  {
+    "word": "celebrity",
+    "phonetic": "/sə'lebrətɪ/",
+    "meaning": "n. 名人，知名人士；名流；名声，名誉",
+    "example": "Many celebrities attended the film premiere. 许多名人出席了电影首映式。"
+  },
+  {
+    "word": "emotion",
+    "phonetic": "/ɪ'məʊʃən/",
+    "meaning": "n. 感情，激情，情绪；激动，感动",
+    "example": "Emotion can sometimes cloud our judgment. 情绪有时会蒙蔽我们的判断。"
+  },
+  {
+    "word": "giant",
+    "phonetic": "/'dʒaɪənt/",
+    "meaning": "n. 巨人，伟人，卓越人物 a. 巨大的，特大的",
+    "example": "The company has become a giant in the technology industry. 这家公司已成为科技行业的巨头。"
+  },
+  {
+    "word": "interior",
+    "phonetic": "/ɪn'tɪərɪə/",
+    "meaning": "n. 内部，屋内；内地，腹地，内陆 a. 内部的，里面的；室内的",
+    "example": "The interior of the house was beautifully decorated. 房屋内部装饰得很漂亮。"
+  },
+  {
+    "word": "furthermore",
+    "phonetic": "/ˌfɜːðə'mɔː/",
+    "meaning": "ad. 而且，再者，另外还有",
+    "example": "Furthermore, in the early days of longline fishing, a lot of fish were lost to sharks after they had been hooked. (2006年 Text 3) 而且，在使用多钩长线捕鱼的初期，许多鱼被钩住后又被鲨鱼夺走。"
+  },
+  {
+    "word": "staff",
+    "phonetic": "/stɑːf/",
+    "meaning": "n. 工作人员，全体职员；全体教员；棍棒 vt. 配备职员",
+    "example": "Many factories and shops, too, are largely staffed by women, many of them married. 很多工厂和商店职员大部分是女性，而且其中多数是已婚女性。"
+  },
+  {
+    "word": "ensure",
+    "phonetic": "/ɪn'ʃʊə/",
+    "meaning": "vt. 确保，担保，保证；保护，使安全",
+    "example": "If we are serious about ensuring that our science is both meaningful and reproducible, we must ensure that our institutions encourage that kind of science. (2019年 Text 3) 如果当真要确保我们的科学既有意义同时又可循环利用，我们就必须确保我们的机构能够鼓励这样一种科学。"
+  },
+  {
+    "word": "vote",
+    "phonetic": "/vəʊt/",
+    "meaning": "n. 投票，表决；选票；选举权，投票权 v. 投票，表决；选出，选上；一致同意",
+    "example": "The committee voted to accept the proposal. 委员会投票接受该提案。"
+  },
+  {
+    "word": "negative",
+    "phonetic": "/'negətɪv/",
+    "meaning": "a. 消极的，反面的；否定的；负的，阴性的 n.（照相的）底片；负数",
+    "example": "\"Thinking about long-term consequences is key to reducing the possible negative effects of curiosity,\" Hsee says. (2018年英语二 Use of English) Hsee 说：\"思考长期后果才是减轻好奇心负面消极影响的关键所在。\""
+  },
+  {
+    "word": "strain",
+    "phonetic": "/streɪn/",
+    "meaning": "n. 紧张，压力；被拉紧的状态；扭伤 v. 拉紧；扭伤；尽力；过滤",
+    "example": "But most women today are coping with a lot of obligations, with few breaks, and feeling the strain. (2008年 Text 1) 但是现在的大多数女性都承担着许多责任，很少有放松的时候，感到身心俱疲。"
+  },
+  {
+    "word": "licence",
+    "phonetic": "/'laɪsəns/",
+    "meaning": "n. 许可证，执照；许可，特许 vt. 给…发许可证，准许",
+    "example": "You need a licence to drive a car. 开车需要执照。"
+  },
+  {
+    "word": "humanity",
+    "phonetic": "/hjuː'mænɪtɪ/",
+    "meaning": "n. 人，人类（总称）；仁慈，博爱，同情心；人性",
+    "example": "This discovery will benefit all humanity. 这一发现将使全人类受益。"
+  },
+  {
+    "word": "exception",
+    "phonetic": "/ɪk'sepʃən/",
+    "meaning": "n. 除外，例外",
+    "example": "There is no exception to this rule. 这条规则没有例外。"
+  },
+  {
+    "word": "skeptical",
+    "phonetic": "/'skeptɪkəl/",
+    "meaning": "a. 抱有怀疑态度的",
+    "example": "Many scientists remain skeptical about the new theory. 许多科学家仍对这一新理论持怀疑态度。"
+  },
+  {
+    "word": "detect",
+    "phonetic": "/dɪ'tekt/",
+    "meaning": "vt. 发现，发觉，察觉",
+    "example": "The notion is that people have failed to detect the massive changes which have happened in the ocean because they have been looking back only a relatively short time into the past. (2006年 Text 3) 这种观点认为人们还没发觉海洋中的巨大变化，因为他们只回顾了过去相当短的一段时间的情况。"
+  },
+  {
+    "word": "sequence",
+    "phonetic": "/'siːkwəns/",
+    "meaning": "n. 序列，前后次序，顺序 vt. 按顺序排好；使程序化",
+    "example": "Please keep the cards in sequence. 请按顺序摆放这些卡片。"
+  },
+  {
+    "word": "activate",
+    "phonetic": "/'æktɪveɪt/",
+    "meaning": "vt. 使…活动起来，开始起作用；激活；使…具有放射性",
+    "example": "You need to activate the account before using it. 使用前需要激活账户。"
+  },
+  {
+    "word": "caution",
+    "phonetic": "/'kɔːʃən/",
+    "meaning": "n. 小心，谨慎；警告，告诫 vt. 警告",
+    "example": "The police issued a caution about the escaped prisoner. 警方就逃犯发出了警告。"
+  },
+  {
+    "word": "verbal",
+    "phonetic": "/'vɜːbəl/",
+    "meaning": "a. 口头的，非书面的；与言辞有关的，文字上的；逐字的",
+    "example": "Verbal communication is often more effective than written notes. 口头交流通常比书面便条更有效。"
+  },
+  {
+    "word": "instrument",
+    "phonetic": "/'ɪnstrʊmənt/",
+    "meaning": "n. 器械，器具；乐器；（测量）仪器，仪表；制度；法律文件",
+    "example": "He plays several musical instruments. 他会演奏好几种乐器。"
+  },
+  {
+    "word": "handle",
+    "phonetic": "/'hændl/",
+    "meaning": "n. 门把手，拉手；柄，把；（掌握事情、问题等的）方法 vt. 控制，应付（局势、人、工作或感情）；操纵，驾驶（车辆、动物、工具等）",
+    "example": "To tell the truth, I don't know if I can handle the job. 说实话，我不知道自己是否能胜任这份工作。"
+  },
+  {
+    "word": "mechanical",
+    "phonetic": "/mɪ'kænɪkəl/",
+    "meaning": "a. 机械的，机械制造的；机械学的，力学的；呆板的",
+    "example": "The device has a mechanical problem. 这个装置有机械问题。"
+  },
+  {
+    "word": "reference",
+    "phonetic": "/'refrəns/",
+    "meaning": "n. 谈到，提及；参考，查阅；证明文书，推荐信",
+    "example": "It is this implicit or explicit reference to nature that fully justifies the use of the word garden, though in a \"liberated\" sense, to describe these synthetic constructions. (2013年 Part C) 正是对自然或含蓄或清晰的提及，充分证实了用\"花园\"一词来描述这些合成建筑是合乎情理的，即使是从毫无拘泥的意义来讲。"
+  },
+  {
+    "word": "peculiar",
+    "phonetic": "/pɪ'kjuːlɪə/",
+    "meaning": "a. 奇怪的，异常的，怪僻的；特有的，专有的",
+    "example": "Furthermore, humans have the ability to modify the environment in which they live, thus subjecting all other life forms to their own peculiar ideas and fancies. (2003年 Text 1) 而且，人类还有能力改变自己的生存环境，从而让所有其他生命形态服从人类自己独特的想法和想象。"
+  },
+  {
+    "word": "federation",
+    "phonetic": "/ˌfedə'reɪʃən/",
+    "meaning": "n. 联邦，同盟；联盟，联合会；联邦，联邦政府",
+    "example": "The Russian Federation is the largest country in the world. 俄罗斯联邦是世界上最大的国家。"
+  },
+  {
+    "word": "victim",
+    "phonetic": "/'vɪktɪm/",
+    "meaning": "n. 牺牲者，受害者，受灾者；为祭神而杀的人或动物，牺牲",
+    "example": "Until California recently passed a law, American firms did not have to tell anyone, even the victim, when data went astray. (2007年 Text 4) 在最近加州通过的一项法律之前，美国企业在数据丢失时不需要通知任何人，甚至是受害者本人。"
+  },
+  {
+    "word": "rage",
+    "phonetic": "/reɪdʒ/",
+    "meaning": "n. 盛怒 vi. 发怒；肆虐",
+    "example": "He flew into a rage when he heard the news. 听到这个消息，他勃然大怒。"
+  },
+  {
+    "word": "internal",
+    "phonetic": "/ɪn'tɜːnəl/",
+    "meaning": "a. 内部的，里面的；体内的；（机构、地方等）内部的；国内的；内心的",
+    "example": "Interest in historical methods has arisen less through external challenge to the validity of history as an intellectual discipline and more from internal quarrels among historians themselves. (1999年 Part B) 人们之所以关注历史研究的方法论，主要是因为史学界内部意见不一，其次是因为外界并不认为历史是一门学科。"
+  },
+  {
+    "word": "target",
+    "phonetic": "/'tɑːgɪt/",
+    "meaning": "n.（射击的）靶子；目标；（批评、开玩笑等的）对象，笑柄 v. 对…瞄准，指向；以…为目标（对象）",
+    "example": "If that happens, passionate consumers would try to persuade others to boycott products, putting the reputation of the target company at risk. (2011年 Text 3) 如果发生了这样的事情，狂热的消费者会试图劝服其他人共同抵制产品，从而危及目标企业声誉。"
+  },
+  {
+    "word": "genius",
+    "phonetic": "/'dʒiːnɪəs/",
+    "meaning": "n. 天才，天赋；才子",
+    "example": "Einstein was a true genius. 爱因斯坦是一位真正的天才。"
+  },
+  {
+    "word": "amaze",
+    "phonetic": "/ə'meɪz/",
+    "meaning": "vt. 使大为惊奇，使惊愕",
+    "example": "It never ceases to amaze me how much children can learn. 孩子们能学到那么多东西，总是让我感到惊奇。"
+  },
+  {
+    "word": "comparison",
+    "phonetic": "/kəm'pærɪsən/",
+    "meaning": "n. 比较，对照；相似，类似；比拟，比喻",
+    "example": "In comparison with last year, sales have increased. 与去年相比，销售额有所增长。"
+  },
+  {
+    "word": "dependent",
+    "phonetic": "/dɪ'pendənt/",
+    "meaning": "a. 依靠的，受抚养的；取决于…的；隶属的，从属的 n. 受抚养者，侍从",
+    "example": "While few craftsmen or farmers, let alone dependents and servants, left literary compositions to be analyzed, it is obvious that their views were less fully intellectualized. (2009年 Text 4) 虽然极少数手工艺者、农民——更不用说他们的仆从和侍从——留下了可供分析的文学作品，但显然他们的见解是缺乏智慧的。"
+  },
+  {
+    "word": "obscure",
+    "phonetic": "/əb'skjʊə/",
+    "meaning": "a. 不著名的，不重要的；费解的，模糊不清的 v. 使变模糊，掩盖",
+    "example": "The legal issues in the case are obscure: whereas the Supreme Court has ruled that states do have some regulatory authority over nuclear power, legal scholars say that Vermont case will offer a precedent-setting test of how far those powers extend. (2012年 Text 2) 该案的法律界定很模糊：虽然最高法院判决过，各州的确有权管理核电站，但法学家说佛蒙特案将为那些类似权力扩展案件提供先例。"
+  },
+  {
+    "word": "excessive",
+    "phonetic": "/ɪk'sesɪv/",
+    "meaning": "a. 过多的，过分的，过度的",
+    "example": "Excessive drinking is harmful to health. 过量饮酒有害健康。"
+  },
+  {
+    "word": "unlikely",
+    "phonetic": "/ʌn'laɪklɪ/",
+    "meaning": "a. 未必可能的，不大可能的；不大会成功的；不大有希望的 ad. 未必",
+    "example": "It is unlikely to rain today. 今天不大可能下雨。"
+  },
+  {
+    "word": "representative",
+    "phonetic": "/ˌreprɪ'zentətɪv/",
+    "meaning": "a. 典型的，代表性的；代表制的 n. 代表，代理人",
+    "example": "She was elected as a representative of the student body. 她被选为学生代表。"
+  },
+  {
+    "word": "candidate",
+    "phonetic": "/'kændɪdeɪt/",
+    "meaning": "n. 候选人，候补人；申请求职者；攻读学位者",
+    "example": "He is a candidate for the position of manager. 他是经理职位的候选人。"
+  },
+  {
+    "word": "zone",
+    "phonetic": "/zəʊn/",
+    "meaning": "n. 地区，区域；气候带 vt. 将…分区，使…分成地带",
+    "example": "This area has been zoned for industrial use. 该地区已被划为工业区。"
+  },
+  {
+    "word": "provided",
+    "phonetic": "/prə'vaɪdɪd/",
+    "meaning": "conj. 如果，假如；只有…才…，以…为条件",
+    "example": "The other banks are going to be eager to help, provided that they see that he has a specific plan. 如果看到他有具体的计划，其他银行会很愿意提供帮助。"
+  },
+  {
+    "word": "relieve",
+    "phonetic": "/rɪ'liːv/",
+    "meaning": "vt. 减轻（痛苦、焦虑或困扰）；给…换班；调剂；替下",
+    "example": "On July 29th they were relieved, at least temporarily. A federal appeals court overturned the prior decision, ruling that Myriad Genetics could indeed hold patents that help forecast a woman's risk of breast cancer. (2012年英语二 Text 3) 7月29日，他们暂时松了一口气。联邦上诉法院推翻了先前的裁定，判定 Myriad Genetic 公司的确可以就两种帮助预测女性乳腺癌风险的基因享有专利。"
+  },
+  {
+    "word": "prejudice",
+    "phonetic": "/'predʒʊdɪs/",
+    "meaning": "n. 成见，偏见，歧视；损害 vt. 使抱偏见，使有偏见；损害，不利于",
+    "example": "Prejudice against people from different backgrounds is unacceptable. 对不同背景的人抱有偏见是不可接受的。"
+  },
+  {
+    "word": "intense",
+    "phonetic": "/ɪn'tens/",
+    "meaning": "a. 强烈的，剧烈的，极度的；（感情或意见）极为强烈、严肃的",
+    "example": "The competition for the scholarship was intense. 奖学金竞争非常激烈。"
+  },
+  {
+    "word": "persuade",
+    "phonetic": "/pə'sweɪd/",
+    "meaning": "vt. 说服，劝服；使相信，使信服",
+    "example": "搭配 persuade sb. to do sth./into doing sth. 劝说某人去做某事。She persuaded me to join the club. 她说服我加入俱乐部。"
+  },
+  {
+    "word": "typical",
+    "phonetic": "/'tɪpɪkəl/",
+    "meaning": "a. 典型的；（品质、性格等）特有的，独特的；一贯的，平常的",
+    "example": "搭配 be typical of 是…的特点。This is a typical example of his work. 这是他作品的典型例子。"
+  },
+  {
+    "word": "indicate",
+    "phonetic": "/'ɪndɪkeɪt/",
+    "meaning": "vt. 指示；引起对…的注意；表明（意向等）；标志着，代表；指示方向",
+    "example": "The arrows indicate the direction of traffic. 箭头指示车辆行驶方向。"
+  },
+  {
+    "word": "compose",
+    "phonetic": "/kəm'pəʊz/",
+    "meaning": "v. [常用被动语态]组成，构成；创作，作曲；使平静或镇定",
+    "example": "The committee is composed of ten members. 委员会由十名成员组成。"
+  },
+  {
+    "word": "budget",
+    "phonetic": "/'bʌdʒɪt/",
+    "meaning": "n. 预算；预算案；专款 v. 把…编入预算 a. 价格低廉的；收费公道的",
+    "example": "Today's families have budgeted to the limits of their new two-paycheck status. (2007年 Text 3) 如今的家庭根据其新的双收入限度安排开支。"
+  },
+  {
+    "word": "consequently",
+    "phonetic": "/'kɒnsɪkwəntlɪ/",
+    "meaning": "ad. 所以，因此",
+    "example": "Complex international, economic, technological and cultural changes could start to diminish the leading position of English as the language of the world market, and UK interests which enjoy advantage from the breadth of English usage would consequently face new pressures. (2017年 Part C) 国际、经济、技术及文化上的复杂变化逐渐削弱了英语在全球市场的主导地位。进而，得天独厚的英国从英语的广泛使用所获得的利益也将面临新压力。"
+  },
+  {
+    "word": "liberal",
+    "phonetic": "/'lɪbərəl/",
+    "meaning": "a. 心胸宽阔的，开明的；自由的；（指政治、经济、宗教观点上的）自由主义的；慷慨的",
+    "example": "He has a liberal attitude towards other people's beliefs. 他对别人的信仰持开明态度。"
+  },
+  {
+    "word": "eliminate",
+    "phonetic": "/ɪ'lɪmɪneɪt/",
+    "meaning": "vt. 消除，排除，根除，剔除；杀掉，干掉",
+    "example": "India has just announced it will \"eliminate\" all single-use plastic in the country by 2022. (2018年英语二 Text 4) 印度也在不久前宣布，将会在2022年前铲除一次性塑料产品的使用。"
+  },
+  {
+    "word": "observation",
+    "phonetic": "/ˌɒbzə'veɪʃən/",
+    "meaning": "n. 注意，观察；言论，评论；观察资料，观察数据",
+    "example": "The researchers' argument stems from a simple observation about social influence. (2010年 Text 3) 研究者的论点源于对社会影响力的一个简单的观察。"
+  },
+  {
+    "word": "explore",
+    "phonetic": "/ɪk'splɔː(r)/",
+    "meaning": "vt. 探险；探测；仔细检查，研究，探讨",
+    "example": "We need to explore all possible solutions. 我们需要探讨所有可能的解决方案。"
+  },
+  {
+    "word": "unexpected",
+    "phonetic": "/ˌʌnɪk'spektɪd/",
+    "meaning": "a. 意外的，未料到的；想不到的；突如其来的",
+    "example": "Unexpected results have two benefits: you pretty quickly learn to deal with the disappointment and realize that when one door closes, another opens. (2022年英语二翻译) 意料之外的结果有两个好处：其一，你很快就学会应对失望情绪，并意识到当一扇门关闭时，另一扇门会打开。"
+  },
+  {
+    "word": "suspicious",
+    "phonetic": "/sə'spɪʃəs/",
+    "meaning": "a. 猜疑的，多疑的；可疑的",
+    "example": "搭配 be suspicious of 怀疑，猜疑。I am suspicious of his intentions. 我怀疑他的意图。"
+  },
+  {
+    "word": "confine",
+    "phonetic": "/kən'faɪn/",
+    "meaning": "vt. 限制，使局限；幽禁，禁闭；关押，监禁",
+    "example": "In March 1998, a friend of Williams's got him involuntarily confined to a treatment center for addictions, and wrote to inform the casino of Williams's gambling problems. (2006年 Part B) 1998年3月，威廉姆斯的一个朋友把他强行送入一家戒赌治疗中心，并写信告知赌场有关威廉姆斯的赌博问题。"
+  },
+  {
+    "word": "census",
+    "phonetic": "/'sensəs/",
+    "meaning": "n. 人口普查，人口调查",
+    "example": "The census is conducted every ten years. 人口普查每十年进行一次。"
+  },
+  {
+    "word": "misery",
+    "phonetic": "/'mɪzərɪ/",
+    "meaning": "n. 痛苦，苦难；悲惨的境遇；贫苦",
+    "example": "The war caused widespread misery. 战争造成了广泛的苦难。"
+  },
+  {
+    "word": "painful",
+    "phonetic": "/'peɪnfʊl/",
+    "meaning": "a. 使痛苦的，使肉体疼痛的；困难的，令人不快的",
+    "example": "The interview was a painful experience. 那次面试是一次痛苦的经历。"
+  },
+  {
+    "word": "series",
+    "phonetic": "/'sɪəriːz/",
+    "meaning": "n. 一系列；辑，批；丛书，丛刊",
+    "example": "搭配 in series 连续地，形成系列的排列；a series of 一系列；一连串。The book is part of a series on modern history. 这本书是现代历史系列丛书的一部分。"
+  },
+  {
+    "word": "equality",
+    "phonetic": "/iː'kwɒlɪtɪ/",
+    "meaning": "n. 平等",
+    "example": "The law guarantees equality of opportunity. 法律保障机会平等。"
+  },
+  {
+    "word": "isolate",
+    "phonetic": "/'aɪsəleɪt/",
+    "meaning": "vt. set apart 使隔离，使孤立，使分离",
+    "example": "They are finding themselves increasingly isolated within the teaching profession. 他们发现自己在教育界越来越孤立无助。"
+  },
+  {
+    "word": "dissolve",
+    "phonetic": "/dɪ'zɒlv/",
+    "meaning": "v.（使）溶解；使（社团）解散；不能自制；消失",
+    "example": "His new-found optimism dissolved. 他刚刚萌生的乐观情绪消失了。"
+  },
+  {
+    "word": "monopoly",
+    "phonetic": "/mə'nɒpəlɪ/",
+    "meaning": "n. 垄断，专卖；垄断物，专卖商品",
+    "example": "What matters is that they will belong to a private monopoly which developed them using public resources. (2018年 Text 3) 重要的是，这些算法将属于私人垄断，而他们的开发却利用了公共资源。"
+  },
+  {
+    "word": "reinforce",
+    "phonetic": "/ˌriːɪn'fɔːs/",
+    "meaning": "vt. make stronger（以人员设备等）增援，加强力量；加固；强化",
+    "example": "The overall result has been to make entrance to professional geological journals harder for amateurs, a result that has been reinforced by the widespread introduction of refereeing, first by national journals in the nineteenth century and then by several local geological journals in the twentieth century. (2001年 Text 1) 结果是，业余人员更难在专业地质刊物上发表文章。评审制度的广泛采用强化了这一结果。该制度先被19世纪的国家级刊物引入，后又在20世纪被几家地方级地质学刊物使用。"
+  },
+  {
+    "word": "continuous",
+    "phonetic": "/kən'tɪnjʊəs/",
+    "meaning": "a.（空间上）不断延展的，连绵的，连续不断的",
+    "example": "The atmosphere is a continuous layer of gases. 大气圈是连续的气体层。"
+  },
+  {
+    "word": "competent",
+    "phonetic": "/'kɒmpɪtənt/",
+    "meaning": "a. 能胜任的，合格的；有效的，足够的；有法定资格的",
+    "example": "In fact, it is difficult to see how journalists who do not have a clear grasp of the basic features of the Canadian Constitution can do a competent job on political stories. (2007年 Part C) 实际上，很难想象那些对加拿大宪法的基本特点缺乏清晰了解的新闻工作者如何能够胜任政治新闻报道的工作。"
+  },
+  {
+    "word": "mission",
+    "phonetic": "/'mɪʃən/",
+    "meaning": "n. 使命，任务，天职；代表团，使团",
+    "example": "The team's mission was to rescue the hostages. 小队的任务是营救 hostage。"
+  },
+  {
+    "word": "counsel",
+    "phonetic": "/'kaʊnsəl/",
+    "meaning": "n. [单复数同]律师，法律顾问；忠告；协商，讨论 v. 建议；忠告；辅导",
+    "example": "There's no career counseling implicit in all of this. (2004年 Text 1) 程序都不会有隐含的求职建议。"
+  },
+  {
+    "word": "output",
+    "phonetic": "/'aʊtpʊt/",
+    "meaning": "n. 产量；输出；作品 vt. 输出（信息、数据等）",
+    "example": "搭配 put...out 生产出来→ output 产量；输出。No input, no output. 没有输入就没有输出。"
+  },
+  {
+    "word": "highlight",
+    "phonetic": "/'haɪlaɪt/",
+    "meaning": "n. 最突出的部分，最精彩的场面；[复数]挑染的头发；（绘画、照片上的）强光部分，明亮部分 vt. 使突出，使注意力集中于；（用色笔）标出，突出显示；挑染",
+    "example": "The current emphasis on standardized testing highlights analysis and procedure, meaning that few of us inherently use our innovative and collaborative modes of thought. (2009年 Text 1) 目前标准化测试主要强调分析和程序，也就是说，我们中很少有人会本能地使用创新和协作的思维方式。"
+  },
+  {
+    "word": "tolerance",
+    "phonetic": "/'tɒlərəns/",
+    "meaning": "n. 容忍，忍受，宽容；忍受能力，耐久力",
+    "example": "We should show greater tolerance towards different opinions. 我们应该对不同意见表现出更大的宽容。"
+  },
+  {
+    "word": "imagination",
+    "phonetic": "/ɪˌmædʒɪ'neɪʃən/",
+    "meaning": "n. 想象，想象力；空想，妄想",
+    "example": "Children have rich imagination. 孩子们拥有丰富的想象力。"
+  },
+  {
+    "word": "oblige",
+    "phonetic": "/ə'blaɪdʒ/",
+    "meaning": "vt. 迫使；施恩于，帮…的忙；使感激",
+    "example": "We are obliged to them because some of these languages have since vanished, as the peoples who spoke them died out or became assimilated and lost their native languages. (2004年 Part C) 我们感激他们，因为在此之后，随着说这些语言的民族或是消亡或是被同化而失去母语，这些语言中有一些就此消失了。"
+  },
+  {
+    "word": "diverse",
+    "phonetic": "/daɪ'vɜːs/",
+    "meaning": "a. many and different 不同的，多种多样的；含有各种不同成分（或性质）的",
+    "example": "The city has a diverse population. 这座城市有多样化的人口。"
+  },
+  {
+    "word": "reliable",
+    "phonetic": "/rɪ'laɪəbl/",
+    "meaning": "a. 可靠的，可信赖的",
+    "example": "He is a reliable friend who always keeps his promises. 他是一个可靠的朋友，总是信守承诺。"
+  },
+  {
+    "word": "concentrate",
+    "phonetic": "/'kɒnsentreɪt/",
+    "meaning": "v. 集中，聚集；浓缩；全神贯注 n. 浓缩物",
+    "example": "搭配 concentrate on 专心于，把思想集中于。I need to concentrate on my work. 我需要专心工作。"
+  },
+  {
+    "word": "participant",
+    "phonetic": "/pɑː'tɪsɪpənt/",
+    "meaning": "n. 参加者，参与者",
+    "example": "All participants in the study were over 18. 所有研究参与者均超过18岁。"
+  },
+  {
+    "word": "explosion",
+    "phonetic": "/ɪk'spləʊʒən/",
+    "meaning": "n. 爆炸（声）；突增，激增",
+    "example": "搭配 population explosion 人口爆炸，人口激增。The explosion was heard miles away. 爆炸声在数英里外都能听到。"
+  },
+  {
+    "word": "hijack",
+    "phonetic": "/'haɪdʒæk/",
+    "meaning": "n.（对飞机、车辆等的）劫持事件 vt. 劫持（飞机、车辆或船）；操纵，控制",
+    "example": "Members of social networks, for instance, are learning that they can hijack media to apply pressure on the businesses that originally created them. (2011年 Text 3) 比如，社交网络成员领悟到，他们可通过\"劫持\"媒介对创建该媒介的企业施加压力。"
+  },
+  {
+    "word": "reckon",
+    "phonetic": "/'rekən/",
+    "meaning": "vt. 推断，估计；设想；认为",
+    "example": "In science generally, however, the nineteenth century must be reckoned as the crucial period for this change in the structure of science. (2001年 Text 1) 然而，从科学这个整体来看，19世纪应该被视为科学结构发生变化的关键时期。"
+  },
+  {
+    "word": "quote",
+    "phonetic": "/kwəʊt/",
+    "meaning": "vt. 引用，引述 vt. 报（价），开（价）；引证，引述",
+    "example": "The author quotes the example of our ancestors to show that education emerged... 作者引用我们祖先的例子是为了展示教育……"
+  },
+  {
+    "word": "discard",
+    "phonetic": "/dɪs'kɑːd/",
+    "meaning": "vt. 丢弃，抛弃",
+    "example": "搭配 discard A for B 舍A取B。We should discard old habits that no longer serve us. 我们应该抛弃那些不再有益于我们的旧习惯。"
+  },
+  {
+    "word": "integrate",
+    "phonetic": "/'ɪntɪgreɪt/",
+    "meaning": "v. 使融入群体；使成为一体；使结合，使合并",
+    "example": "Nevertheless, the word \"amateur\" does carry a connotation that the person concerned is not fully integrated into the scientific community and, in particular, may not fully share its values. (2001年 Text 1) 但是\"业余\"这个词隐含这样的意义：所指的那个人没有完全融入某个科学家群体，尤其是，他可能并不完全认同这个群体的价值观。"
+  },
+  {
+    "word": "dominant",
+    "phonetic": "/'dɒmɪnənt/",
+    "meaning": "a. 最显著的，最重要的；占优势的，支配的",
+    "example": "The dominant theme in the novel is love. 这部小说的主要主题是爱情。"
+  },
+  {
+    "word": "export",
+    "phonetic": "/'ekspɔːt/",
+    "meaning": "n. 输出，出口；出口商品，输出货物 vi. 输出，出口",
+    "example": "The country exports oil to many parts of the world. 该国向世界各地出口石油。"
+  },
+  {
+    "word": "strategy",
+    "phonetic": "/'strætədʒɪ/",
+    "meaning": "n. 策略，计谋；战略学，兵法",
+    "example": "We need a new marketing strategy. 我们需要一个新的营销策略。"
+  },
+  {
+    "word": "adopt",
+    "phonetic": "/ə'dɒpt/",
+    "meaning": "vt. 采取，采纳；采用；正式通过，批准；领养，收养",
+    "example": "Much can be done. Scientists could \"adopt\" middle school classes and present their own research. (2003年 Text 2) 有很多事可以做。科学家可以\"选定\"中学课堂，介绍他们的实验成果。"
+  },
+  {
+    "word": "commodity",
+    "phonetic": "/kə'mɒdɪtɪ/",
+    "meaning": "n. goods, trade goods 商品；日用品",
+    "example": "搭配 commodity price 商品价格。Oil is a valuable commodity. 石油是一种宝贵的商品。"
+  },
+  {
+    "word": "reputation",
+    "phonetic": "/ˌrepjʊ'teɪʃən/",
+    "meaning": "n. 名誉，名声",
+    "example": "From then on his sketches, which appeared under the pen name \"Boz\" in The Evening Chronicle, earned him a modest reputation. (2017年 Part B) 从那时起，他开始以笔名\"波兹\"在《晚间纪事报》上发表札记短文，并且获得了一些名声。"
+  },
+  {
+    "word": "version",
+    "phonetic": "/'vɜːʃən/",
+    "meaning": "n. 版本；译文，译本；说法",
+    "example": "One example of how artists and scientists have together rocked the scenes came last month when the Sydney Symphony Orchestra performed a reworked version of Antonio Vivaldi's The Four Seasons. (2022年英语一 Text 3) 上个月，悉尼交响乐团演奏了安东尼奥·维瓦尔第的《四季》的改编版，这是艺术家和科学家共同打造震撼场面的一个例子。"
+  },
+  {
+    "word": "anywhere",
+    "phonetic": "/'enɪweə/",
+    "meaning": "ad. 无论哪里，随便什么地方；什么地方，任何一点",
+    "example": "To be sure, he performs an impressive variety of interesting compositions, but it is not necessary for me to visit Avery Fisher Hall, or anywhere else, to hear interesting orchestral music. (2011年 Text 1) 诚然，他演奏了给人留下深刻印象的有趣作曲，但我没必要非去艾弗里·费雪音乐厅或其他地方去欣赏有趣的管弦乐。"
+  },
+  {
+    "word": "split",
+    "phonetic": "/splɪt/",
+    "meaning": "v. 产生分歧；分开；裂开 n. 裂口；分裂，分歧；分摊",
+    "example": "搭配 split on sb. 出卖或揭发某人；split up (with sb.) 绝交；断绝关系。The group split into two factions. 这个团体分裂成两派。"
+  },
+  {
+    "word": "statement",
+    "phonetic": "/'steɪtmənt/",
+    "meaning": "n. 陈述；结算表，报告书",
+    "example": "Finally, because the ultimate stakeholders are patients, the health research community should actively recruit to its cause not only well-known personalities such as Stephen Cooper, who has made courageous statements about the value of animal research, but all who receive medical treatment. (2003年 Text 2) 最后，因为最有利益关系的是病人，医疗研究机构不仅应该积极争取像斯蒂芬·库伯这样曾大胆陈述动物研究价值的名人来支持自己的事业，而且应该争取所有接受过医疗的人。"
+  },
+  {
+    "word": "overcome",
+    "phonetic": "/ˌəʊvə'kʌm/",
+    "meaning": "vt. 战胜，克服；（感情等）压倒，使受不了",
+    "example": "She overcame many difficulties to achieve her goal. 她克服了许多困难以实现目标。"
+  },
+  {
+    "word": "vulnerable",
+    "phonetic": "/'vʌlnərəbl/",
+    "meaning": "a. 易受攻击的；（指人或其情感）脆弱的；易受诱惑的",
+    "example": "Encouraging kids to reject the life of the mind leaves them vulnerable to exploitation and control. (2004年 Text 4) 鼓励孩子们排斥精神生活，会使他们很容易被利用和控制。"
+  },
+  {
+    "word": "partial",
+    "phonetic": "/'pɑːʃəl/",
+    "meaning": "a. 不完全的，部分的；偏袒的，有偏好的；过分喜爱…的",
+    "example": "The decision was based on partial information. 这个决定是基于部分信息做出的。"
+  },
+  {
+    "word": "external",
+    "phonetic": "/ɪk'stɜːnəl/",
+    "meaning": "a. 外部的，外面的；外用的；外观的，表面的",
+    "example": "Today, the social sciences are largely focused on disciplinary problems and internal scholarly debates, rather than on topics with external impact. (2013年 Part B) 目前，社会科学大多是关注学科问题和内部的学术讨论，而不是有关外部影响的主题。"
+  },
+  {
+    "word": "cease",
+    "phonetic": "/siːs/",
+    "meaning": "v. stop, put an end to (a state or an activity) 停止，终止",
+    "example": "The factory will cease production at the end of the month. 工厂将于月底停止生产。"
+  },
+  {
+    "word": "legislation",
+    "phonetic": "/ˌledʒɪs'leɪʃən/",
+    "meaning": "n. 法律，法规；立法，法律的制定（或通过）",
+    "example": "The key messages that have been put together for World Environment Day do include a call for governments to enact legislation to curb single-use plastics. But the overarching message is directed at individuals. (2019年英语二 Text 4) 尽管在世界环境日所呼吁的重要内容中，确实包括呼吁政府立法来抑制一次性塑料产品的使用，但是最主要的，还是指向消费者个人。"
+  },
+  {
+    "word": "premium",
+    "phonetic": "/'priːmɪəm/",
+    "meaning": "n. 保险费；额外费用，津贴；奖金 a. 高级的，优质的；售价高的",
+    "example": "Customers are willing to pay a premium for organic products. 顾客愿意为有机产品支付高价。"
+  },
+  {
+    "word": "vary",
+    "phonetic": "/'veərɪ/",
+    "meaning": "vi. 变化；不同，偏离 vt. make or become different 使不同；使多样化",
+    "example": "搭配 vary from...to... 由…到…情况不等。Prices vary from store to store. 各家商店的价格不同。"
+  },
+  {
+    "word": "curve",
+    "phonetic": "/kɜːv/",
+    "meaning": "n. 曲线，弧线；（棒球的）旋球，曲线球；弯曲部，弯曲处 v. 弄弯，使弯曲",
+    "example": "The road curves to the left. 道路向左弯曲。"
+  },
+  {
+    "word": "random",
+    "phonetic": "/'rændəm/",
+    "meaning": "n. 任意行动，随机行为 a. 胡乱的；任意的，随机的",
+    "example": "搭配 at random 随便；任意。Then residents in these communities were phoned at random and asked the same questions. (2001年 Text 3) 这些社区的居民被电话随机采访并问了同样的问题。"
+  },
+  {
+    "word": "violence",
+    "phonetic": "/'vaɪələns/",
+    "meaning": "n. 强烈，猛烈，剧烈；暴力（行为）；（行为、言语的）狂热；狂热行为",
+    "example": "搭配 do violence to 损害。Domestic violence is a serious social problem. 家庭暴力是一个严重的社会问题。"
+  },
+  {
+    "word": "corporation",
+    "phonetic": "/ˌkɔːpə'reɪʃən/",
+    "meaning": "n. 法人，法人团体；（股份有限）公司；市政当局，（大学）校务委员会",
+    "example": "The corporation announced record profits this year. 该公司今年宣布了创纪录的利润。"
+  },
+  {
+    "word": "creature",
+    "phonetic": "/'kriːtʃə/",
+    "meaning": "n. 生物，动物；人；创造物，产物",
+    "example": "The researchers studied the behaviour of female brown capuchin monkeys. They look cute. They are good-natured, cooperative creatures, and they share their food readily. (2005年 Text 1) 研究者对雌性棕色卷尾猴的行为进行了研究。这些猴子看起来很可爱，它们生性合作，并且乐意分享食物。"
+  },
+  {
+    "word": "digital",
+    "phonetic": "/'dɪdʒɪtəl/",
+    "meaning": "a. 数字的；数据的",
+    "example": "We live in the digital age. 我们生活在数字时代。"
+  },
+  {
+    "word": "persist",
+    "phonetic": "/pə'sɪst/",
+    "meaning": "v. 坚持；固执；存留；继续存在",
+    "example": "搭配 persist in sth./doing sth. 坚持。She persisted in her search for truth. 她执着地追求真理。"
+  },
+  {
+    "word": "suspicion",
+    "phonetic": "/sə'spɪʃən/",
+    "meaning": "n. doubt about someone's honesty; the state of being suspected 怀疑（感）；感觉，看法；少量",
+    "example": "搭配 above/beyond suspicion 无可置疑；under suspicion (of sth.) 涉嫌。The police arrested him on suspicion of theft. 警方因涉嫌盗窃逮捕了他。"
+  },
+  {
+    "word": "dedicate",
+    "phonetic": "/'dedɪkeɪt/",
+    "meaning": "vt. 以…供奉；把…献给；捐献",
+    "example": "搭配 dedicate oneself to sth. 致力于，献身于。But his primary task is not to think about the moral code, which governs his activity, any more than a businessman is expected to dedicate his energies to an exploration of rules of conduct in business. (2006年 Part C) 但是，普通科学家的主要任务并非思考指导其行为的道德规范，正如我们并不指望商人把精力投入到商业行为的探索一样。"
+  },
+  {
+    "word": "denial",
+    "phonetic": "/dɪ'naɪəl/",
+    "meaning": "n. 否认，否定，拒绝承认；脱离关系；拒绝相信，拒绝给予，拒绝做",
+    "example": "The prisoner repeated denials of the charges against him. 囚犯对被控罪名再三否认。"
+  },
+  {
+    "word": "assign",
+    "phonetic": "/ə'saɪn/",
+    "meaning": "vt. give a task to 分配，布置（作业）；选派，指派；指定（时间、地点等）",
+    "example": "搭配 assign sb. to/as sth. 指定某人到/担任…；assign sth. to sb. 分配任务给某人；转让给某人（财产、权力）。Certainly, no homework should be assigned that students cannot do without expensive equipment. (2012年英语二 Text 1) 显然，没有哪项家庭作业是没有昂贵设备就无法完成的。"
+  },
+  {
+    "word": "prosperity",
+    "phonetic": "/prɒ'sperɪtɪ/",
+    "meaning": "n. 发达，兴隆，昌盛，繁荣",
+    "example": "搭配 economic prosperity 经济繁荣。The country enjoyed a period of peace and prosperity. 这个国家经历了一段和平繁荣的时期。"
+  },
+  {
+    "word": "outlook",
+    "phonetic": "/'aʊtlʊk/",
+    "meaning": "n. 观点，见解；展望，前景；世界观",
+    "example": "He has a positive outlook on life. 他对生活持乐观态度。"
+  },
+  {
+    "word": "royal",
+    "phonetic": "/'rɔɪəl/",
+    "meaning": "a. 王室的，皇家的；盛大的，极好的 n. 王室成员",
+    "example": "The royal family attended the ceremony. 王室成员出席了典礼。"
+  },
+  {
+    "word": "machinery",
+    "phonetic": "/mə'ʃiːnərɪ/",
+    "meaning": "n. 机器，机械",
+    "example": "The factory is full of heavy machinery. 工厂里到处都是重型机械。"
+  },
+  {
+    "word": "component",
+    "phonetic": "/kəm'pəʊnənt/",
+    "meaning": "n. 组成部分，组成成分；零件，部件，电路元件 a. 组成的，构成的",
+    "example": "Of all the components of a good night's sleep, dreams seem to be least within our control. (2005年 Text 3) 在一个良好睡眠的构成因素中，梦好像是我们最不能控制的。"
+  },
+  {
+    "word": "widespread",
+    "phonetic": "/'waɪdspred/",
+    "meaning": "a. 广泛流传的，普遍的，遍布的",
+    "example": "The disease is widespread in rural areas. 这种疾病在农村地区广泛流行。"
+  },
+  {
+    "word": "switch",
+    "phonetic": "/swɪtʃ/",
+    "meaning": "n. 开关；骤变；细棍 v. 转换，改变；调换",
+    "example": "搭配 switch (sth.) (over) to sth. （使…）转变或改变（尤指突然）。He switched the lights off. 他关掉了灯。"
+  },
+  {
+    "word": "dismiss",
+    "phonetic": "/dɪs'mɪs/",
+    "meaning": "vt. 免职，解雇；让…离开，遣散，解散；不再考虑，摒弃（念头、想法等）；驳回",
+    "example": "搭配 dismiss sb. from sth. 解雇；免除。Rather than dismissing ourselves as unchangeable creatures of habit, we can instead direct our own change by consciously developing new habits. (2009年 Text 1) 我们可以通过有意识地培养新习惯来主动做出改变，而不是将自己视为一成不变的习惯性生物。"
+  },
+  {
+    "word": "melt",
+    "phonetic": "/melt/",
+    "meaning": "v. 让（使）融化，熔化；（使）消散，（使）逐渐消失",
+    "example": "搭配 melt away（冰、雪等）融化掉；使消散；melt sth. down 熔化（金属）；melt into 逐渐融入。The snow began to melt in the sun. 雪在阳光下开始融化。"
+  },
+  {
+    "word": "impulse",
+    "phonetic": "/'ɪmpʌls/",
+    "meaning": "n. a sudden desire to do something 冲动，突然的欲望；推动，动力；神经脉动；（电学上的）脉冲",
+    "example": "搭配 on (an) impulse 冲动地。She bought the dress on impulse. 她一时冲动买了这条裙子。"
+  },
+  {
+    "word": "politician",
+    "phonetic": "/ˌpɒlɪ'tɪʃən/",
+    "meaning": "n. 政治家（如议员、政府官员等），政客；善于玩弄权术者",
+    "example": "The politician gave a speech about education reform. 那位政治家发表了关于教育改革的演讲。"
+  },
+  {
+    "word": "endure",
+    "phonetic": "/ɪn'djʊə/",
+    "meaning": "vt. 忍耐；容忍 vi. 持续，持久；忍耐",
+    "example": "He had to endure the taunts of his successful rival. 他不得不忍受来自取得成功了的对手的讥笑。"
+  },
+  {
+    "word": "subscribe",
+    "phonetic": "/səb'skraɪb/",
+    "meaning": "vi. 订阅；同意（观点、建议） v. 捐款；签署；认购股票",
+    "example": "搭配 subscribe to sth. 同意，赞成；订购。Copyright rested with the journal publisher, and researchers seeking knowledge of the results would have to subscribe to the journal. (2008年 Text 2) 版权归期刊出版商所有，而那些想了解研究成果的研究者将不得不订阅该期刊。"
+  },
+  {
+    "word": "passion",
+    "phonetic": "/'pæʃən/",
+    "meaning": "n. 强烈的情感，激情，（尤指）情欲，激怒；狂怒，盛怒；爱好，热爱",
+    "example": "He has a passion for music. 他热爱音乐。"
+  },
+  {
+    "word": "interfere",
+    "phonetic": "/ˌɪntə'fɪə/",
+    "meaning": "vi. 干预，干涉；调停，排解；妨碍，打扰",
+    "example": "搭配 interfere in sth. 介入某事；interfere with sb./sth. 妨碍，阻止；干扰；侵犯。I wish my mother would stop interfering and let me make my own decisions. 我希望妈妈不要再干涉，让我自己拿主意。"
+  },
+  {
+    "word": "captive",
+    "phonetic": "/'kæptɪv/",
+    "meaning": "n. 俘虏，囚徒；受控制的人 a. 受控制的",
+    "example": "Railroads justify rate discrimination against captive shippers on the grounds that in the long run it reduces everyone's cost. (2003年 Text 3) 对\"受控\"托运人实施差别费率，铁路公司提出的理由是长远来看这样做会降低所有人的成本。"
+  },
+  {
+    "word": "attractive",
+    "phonetic": "/ə'træktɪv/",
+    "meaning": "a. 吸引人的，有魅力的",
+    "example": "The city offers an attractive lifestyle for young professionals. 这座城市为年轻专业人士提供了有吸引力的生活方式。"
+  },
+  {
+    "word": "compel",
+    "phonetic": "/kəm'pel/",
+    "meaning": "vt. 强迫；强求，强使发生；把…驱赶到一起",
+    "example": "The Europe Union is now considering legislation to compel corporate boards to maintain a certain proportion of women—up to 60 percent. (2013年英语二 Text 4) 欧盟正在考虑立法迫使公司董事会保留一定比例的女性——至少占60%。"
+  },
+  {
+    "word": "contend",
+    "phonetic": "/kən'tend/",
+    "meaning": "vi. 争夺；竞争；奋斗；争斗 vt. 声称，主张；争论，争辩；斗争，战斗",
+    "example": "It is the playgoers, the RSC contends, who bring in much of the town's revenue because they spend the night (some of them four or five nights) pouring cash into the hotels and restaurants. (2006年 Text 2) 皇家莎士比亚演出公司认为，这些戏迷们对镇上的收入贡献较大，因为他们在镇上住一晚（有的住四晚或五晚），在饭店和宾馆都花费不少。"
+  },
+  {
+    "word": "scatter",
+    "phonetic": "/'skætə/",
+    "meaning": "vt.（使）分散，驱散；散播 n. 散布，散播物",
+    "example": "The crowd scattered when the police arrived. 警察到达时人群散开了。"
+  },
+  {
+    "word": "disorder",
+    "phonetic": "/dɪs'ɔːdə/",
+    "meaning": "n. 混乱，无序，凌乱；骚乱；紊乱，不适 vt. 使混乱，使失调，扰乱",
+    "example": "The room was in complete disorder. 房间一片狼藉。"
+  },
+  {
+    "word": "military",
+    "phonetic": "/'mɪlɪtərɪ/",
+    "meaning": "a. 军事的，军用的 n. 军队，武装力量",
+    "example": "The country has a strong military. 这个国家拥有强大的军队。"
+  },
+  {
+    "word": "occupation",
+    "phonetic": "/ˌɒkjʊ'peɪʃən/",
+    "meaning": "n. 工作，职业；（人）从事的活动，消遣；占领，占据",
+    "example": "What's your occupation? 你的职业是什么？"
+  },
+  {
+    "word": "satisfaction",
+    "phonetic": "/ˌsætɪs'fækʃən/",
+    "meaning": "n. 满足，乐趣；使（欲望）满足的事物；偿还；赔偿物",
+    "example": "搭配 to sb.'s satisfaction/to the satisfaction of sb. 令某人感到满意的是。She smiled with satisfaction. 她满意地笑了。"
+  },
+  {
+    "word": "mechanism",
+    "phonetic": "/'mekənɪzəm/",
+    "meaning": "n. 机制，机能，[乐]机理；（机械）结构，机械装置，（故事的）结构",
+    "example": "The body has a natural defense mechanism against disease. 人体对疾病有天然的防御机制。"
+  },
+  {
+    "word": "device",
+    "phonetic": "/dɪ'vaɪs/",
+    "meaning": "n. 装置，器械，机件；手段；花招，诡计",
+    "example": "This electronic device is easy to use. 这个电子装置易于使用。"
+  },
+  {
+    "word": "hospitality",
+    "phonetic": "/ˌhɒspɪ'tælɪtɪ/",
+    "meaning": "n. 好客，殷勤；款待；（款待客人的）食物，饮料",
+    "example": "We were impressed by their hospitality. 他们的热情好客给我们留下了深刻印象。"
+  },
+  {
+    "word": "stimulate",
+    "phonetic": "/'stɪmjʊleɪt/",
+    "meaning": "vt. 鼓励；刺激",
+    "example": "I was stimulated to examine my deepest thoughts. 我深受启发，开始审视自己内心深处的想法。"
+  },
+  {
+    "word": "flexible",
+    "phonetic": "/'fleksəbl/",
+    "meaning": "a. 易弯曲的，有弹性的；柔韧的；温顺的，灵活的",
+    "example": "We need a more flexible approach to education. 我们需要更灵活的教育方式。"
+  },
+  {
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "meaning": "v. 使（新船）首次下水；发射；创办，发动，发起；推出（新产品） n. 下水；发射；投放市场",
+    "example": "搭配 launch into/in 开始从事，着手。America's Federal Trade Commission launched a round of talks about how to save newspapers. (2011年英语二 Text 2) 美国联邦贸易委员会发起了一轮关于如何拯救报业的会谈。"
+  },
+  {
+    "word": "capture",
+    "phonetic": "/'kæptʃə/",
+    "meaning": "vt. 俘虏，捕获；夺得，占领；引起注意，迷住 n.（被）捕获，（被）俘获",
+    "example": "Dickens crafted complex plots and striking characters that capture the panorama of English society. (2019年 Part B) 狄更斯通过刻画复杂的情节和鲜明的人物形象来反映英国社会的全景。"
+  },
+  {
+    "word": "purchase",
+    "phonetic": "/'pɜːtʃɪs/",
+    "meaning": "vt. 购买；努力取得，（以某种代价）换得 n. 采购；新购的东西",
+    "example": "The way consumers now approach the process of making purchase decisions means that marketing's impact stems from a broad range of factors beyond conventional paid media. (2011年 Text 3) 现在的消费者做出购买决定的方式，意味着市场营销的影响来自于\"传统\"付费媒体之外的众多因素。"
+  },
+  {
+    "word": "jury",
+    "phonetic": "/'dʒʊərɪ/",
+    "meaning": "n.（由12名公民组成的）陪审团；（竞赛的）裁判委员会",
+    "example": "The jury reached a unanimous verdict. 陪审团做出了全体一致的裁决。"
+  },
+  {
+    "word": "lean",
+    "phonetic": "/liːn/",
+    "meaning": "vi. 倾斜，屈身；靠，依靠 a. 瘦的；收益少的；精干的，效率高的",
+    "example": "搭配 lean on (upon) 依靠，依赖。More difficult, in the moment, is discerning precisely how these lean times are affecting society's character. (2012年英语二 Text 4) 而在当前，精确识别这些经济困难时期是如何影响社会特征的则比较困难。"
+  },
+  {
+    "word": "conceive",
+    "phonetic": "/kən'siːv/",
+    "meaning": "v. 构想出，设想；怀有或体验到（某种情感）；懂得；怀（胎）",
+    "example": "搭配 ill conceived 欠考虑的。They should exhibit strong interest and respect for whatever currently interests their fledgling adult (as naive or ill conceived as it may seem) while becoming a partner in exploring options for the future. (2007年 Text 3) 正在长大成人的孩子现在有什么样的兴趣显得幼稚或考虑不周，他们都应该表现出兴趣和尊重，并协助孩子探讨未来的发展机遇。"
+  },
+  {
+    "word": "negotiate",
+    "phonetic": "/nɪ'gəʊʃɪeɪt/",
+    "meaning": "v. discuss the terms of an arrangement 洽谈，磋商，谈判；商定；顺利通过，成功越过（陡坡、险弯等）",
+    "example": "搭配 negotiate with sb. about/for 与…谈判。The two countries are negotiating a peace treaty. 两国正在谈判和平条约。"
+  },
+  {
+    "word": "commission",
+    "phonetic": "/kə'mɪʃən/",
+    "meaning": "n. 委任状；授权，委托；委员会；回扣；佣金；委托制作或完成",
+    "example": "搭配 in commission 可使用，在使用中；on commission 抽取佣金。The \"Case Study Houses\" commissioned from talented modern architects by California Arts & Architecture between 1945 and 1962 were yet another homegrown influence on the \"less is more\" trend. (2011年英语二 Text 3) 《加州艺术与建筑》杂志社在1945到1962年间委托一些才华横溢的现代建筑师们设计了 Case Study Houses，这是本土设计\"少即是多\"趋势的又一个影响。"
+  },
+  {
+    "word": "inquiry",
+    "phonetic": "/ɪn'kwaɪərɪ/",
+    "meaning": "n. 询问；调查；查询；问讯处",
+    "example": "搭配 scientific inquiry/enquiry 用科学方法调查；historical inquiry 历史研究。The police have opened an inquiry into the accident. 警方已对事故展开调查。"
+  },
+  {
+    "word": "latter",
+    "phonetic": "/'lætə/",
+    "meaning": "a. 后者的；末了的；较后的 n.（与former相对应）（刚提及的两者中）后者，（系列中）最后一位，末位",
+    "example": "The latter step would largely offset the financial burden of annually pre-funding retiree health care, thus addressing a long-standing complaint by the USPS and its unions. (2018年 Text 4) 后者将在很大程度上抵消每年提前退休的员工医疗保健的财政负担，从而解决美国邮政署及其工会长期以来的抱怨。"
+  },
+  {
+    "word": "previous",
+    "phonetic": "/'priːvɪəs/",
+    "meaning": "a. 先前的；以前的；过早的；（时间上）稍前的 ad. 在先，在…以前",
+    "example": "搭配 previous to 在…之前。I met him on a previous occasion. 我以前见过他。"
+  },
+  {
+    "word": "visible",
+    "phonetic": "/'vɪzəbl/",
+    "meaning": "a. obvious to the eye; that can be seen 可见的，看得见的；明显的；现有的；可得到的",
+    "example": "The sign was clearly visible from the road. 从路上可以清楚地看到那个标志。"
+  },
+  {
+    "word": "constitution",
+    "phonetic": "/ˌkɒnstɪ'tjuːʃən/",
+    "meaning": "n.（事物的）构造；体质，素质；体制，政体；法规，宪法；任命，制定",
+    "example": "搭配 to propose a new amendment to the Constitution 对宪法提出一项新的修正案。The constitution guarantees freedom of speech. 宪法保障言论自由。"
+  },
+  {
+    "word": "qualification",
+    "phonetic": "/ˌkwɒlɪfɪ'keɪʃən/",
+    "meaning": "n. 资格，授权；条件，限制；合格证书；学历",
+    "example": "What qualifications do you have for this job? 你应聘这份工作有什么资历？"
+  },
+  {
+    "word": "deny",
+    "phonetic": "/dɪ'naɪ/",
+    "meaning": "vt. 拒绝；拒绝承认；拒绝…占有；否认知情",
+    "example": "Today, surrounded by promises of easy happiness, we need art to tell us, as religion once did, Memento mori: remember that you will die, that everything ends, and that happiness comes not in denying this but in living with it. (2006年 Text 4) 如今，周围到处都是轻易就能得到的快乐的许诺，我们需要艺术来告诉我们死的象征意义，正如过去宗教曾经告诉我们的那样：记住你会死去，一切都会消亡，记住幸福不是否认这些，而是与这些共存。"
+  },
+  {
+    "word": "reserve",
+    "phonetic": "/rɪ'zɜːv/",
+    "meaning": "vt. 保留；预订 n. 贮藏，储备；（野生动植物等的）保护区",
+    "example": "搭配 reserve sth. for sb./sth. 保留或储备；in reserve 储存；留以备用。I'd like to reserve a table for two. 我想预订一张两人桌。"
+  },
+  {
+    "word": "flaw",
+    "phonetic": "/flɔː/",
+    "meaning": "n. small mistake 缺点，瑕疵 vt. 使有缺陷，损害",
+    "example": "The most glaring flaw of the social cure as it's presented here is that it doesn't work very well for very long. Rage Against the Haze failed once state funding was cut. (2012年 Text 1) 这里说的社会治疗的明显缺点是它不能长期发挥作用。一旦国家资金被切断，那么\"向烟雾宣战\"的活动就会失败。"
+  },
+  {
+    "word": "consist",
+    "phonetic": "/kən'sɪst/",
+    "meaning": "vi. 组成，构成；在于，存在于；一致，符合",
+    "example": "搭配 consist of 由…组成（或构成）。Yet a considerable number of the most significant collections of criticism published in the 20th century consisted in large part of newspaper reviews. (2010年 Text 1) 然而在20世纪出版的大量的最具重要意义的评论文集中，报刊评论占了很大部分。"
+  },
+  {
+    "word": "aggressive",
+    "phonetic": "/ə'gresɪv/",
+    "meaning": "a. 侵略的，侵犯的，好攻击的；有进取心的",
+    "example": "搭配 be aggressive in 在…有进取心。An aggressive sales strategy helped boost revenue. 积极的销售策略帮助提升了收入。"
+  },
+  {
+    "word": "discourage",
+    "phonetic": "/dɪs'kʌrɪdʒ/",
+    "meaning": "vt. 使泄气，使失去信心；阻止，劝阻",
+    "example": "搭配 discourage sb. from doing sth. 劝阻/阻止某人做某事。The high tuition fees discourage many students from applying to private universities. 高昂的学费使许多学生不敢申请私立大学。"
+  },
+  {
+    "word": "imply",
+    "phonetic": "/ɪm'plaɪ/",
+    "meaning": "vt. 暗示，含有…的意思；意味着",
+    "example": "搭配 imply that 暗示/意味着…。His silence implied that he disagreed with the proposal. 他的沉默暗示着他不同意这项提议。"
   }
 ]

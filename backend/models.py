@@ -2,7 +2,7 @@
 import json
 from datetime import date, datetime
 
-from sqlalchemy import Date, DateTime, Float, Integer, String, Text, func
+from sqlalchemy import Date, DateTime, Integer, String, Text, func
 from sqlalchemy.orm import Mapped, mapped_column
 
 from database import Base
@@ -64,22 +64,3 @@ class WordProgress(Base):
     review_count: Mapped[int] = mapped_column(Integer, default=0)
     next_review_date: Mapped[date | None] = mapped_column(Date, nullable=True)
     last_study_date: Mapped[date | None] = mapped_column(Date, nullable=True)
-
-
-class GeneratedContent(Base):
-    """AI 生成的文章和题目"""
-    __tablename__ = "generated_contents"
-
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    study_record_id: Mapped[int] = mapped_column(Integer, nullable=False, index=True)
-    article: Mapped[str] = mapped_column(Text, default="")
-    questions: Mapped[str] = mapped_column(Text, default="[]")  # JSON
-    created_at: Mapped[datetime] = mapped_column(DateTime, server_default=func.now())
-
-    @property
-    def questions_list(self) -> list:
-        return json.loads(self.questions)
-
-    @questions_list.setter
-    def questions_list(self, data: list):
-        self.questions = json.dumps(data, ensure_ascii=False)

@@ -25,17 +25,21 @@ export const getTodayWords = (wordListId, count = 0, mode = 'new') =>
   api.get('/study/today', { params: { word_list_id: wordListId, count, mode } })
 export const markWord = (wordId, wordListId, known) =>
   api.post('/study/mark', { word_id: wordId, word_list_id: wordListId, known })
+export const markWordsBatch = (wordListId, marks) =>
+  api.post('/study/mark-batch', { word_list_id: wordListId, marks })
 export const completeStudy = (recordId) =>
   api.post('/study/complete', { record_id: recordId })
 export const getHistory = (wordListId) =>
   api.get('/study/history', { params: { word_list_id: wordListId } })
 
-// 生成 API
-export const generateArticle = (studyRecordId) =>
-  api.post('/generate/article', { study_record_id: studyRecordId })
-export const generateQuestions = (studyRecordId) =>
-  api.post('/generate/questions', { study_record_id: studyRecordId })
-export const getGeneratedContent = (studyRecordId) =>
-  api.get(`/generate/content/${studyRecordId}`)
+// AI 生成 API（小段 + 翻译评估）
+export const generatePassage = (words, target = '') =>
+  api.post('/generate/passage', { words, target })
+export const evaluateTranslation = (passage, userTranslation, words) =>
+  api.post('/generate/evaluate', {
+    passage,
+    user_translation: userTranslation,
+    words,
+  })
 
 export default api

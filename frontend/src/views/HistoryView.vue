@@ -36,13 +36,6 @@
           >
             {{ record.status === 'completed' ? '已完成' : '进行中' }}
           </span>
-          <router-link
-            v-if="record.status === 'completed'"
-            :to="`/article/${record.id}`"
-            class="text-sm text-indigo-600 hover:underline"
-          >
-            查看文章
-          </router-link>
         </div>
       </div>
     </div>

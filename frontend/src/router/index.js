@@ -13,12 +13,6 @@ const routes = [
     props: true,
   },
   {
-    path: '/article/:recordId',
-    name: 'Article',
-    component: () => import('../views/ArticleView.vue'),
-    props: true,
-  },
-  {
     path: '/history/:wordListId',
     name: 'History',
     component: () => import('../views/HistoryView.vue'),

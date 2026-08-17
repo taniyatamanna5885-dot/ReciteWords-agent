@@ -24,6 +24,12 @@ class MarkRequest(BaseModel):
     known: bool  # True=认识, False=不认识
 
 
+class MarkBatchRequest(BaseModel):
+    """批量标记单词请求"""
+    word_list_id: int
+    marks: list[MarkRequest]
+
+
 class CompleteRequest(BaseModel):
     """完成学习请求"""
     record_id: int
@@ -111,6 +117,14 @@ async def mark_word(req: MarkRequest, db: AsyncSession = Depends(get_db)):
     """标记单词掌握状态"""
     await mark_word_progress(db, req.word_id, req.word_list_id, req.known)
     return {"success": True, "word_id": req.word_id, "known": req.known}
+
+
+@router.post("/mark-batch")
+async def mark_words_batch(req: MarkBatchRequest, db: AsyncSession = Depends(get_db)):
+    """批量标记单词掌握状态（如 AI 评估判定、一键全部背会）"""
+    for m in req.marks:
+        await mark_word_progress(db, m.word_id, req.word_list_id, m.known)
+    return {"success": True, "updated": len(req.marks)}
 
 
 @router.post("/complete")

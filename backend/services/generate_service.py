@@ -1,132 +1,44 @@
-"""文章与题目生成服务"""
+"""小段生成与翻译评估服务"""
 import asyncio
 import json
 
 from services.llm_service import chat_completion
 
 
-ARTICLE_SYSTEM_PROMPT = """你是一位英语教学专家，擅长编写英语阅读理解文章。
-请根据用户提供的单词列表，生成一篇英文短文。
+PASSAGE_SYSTEM_PROMPT = """你是一位英语教学专家。
+请根据用户提供的5个单词，生成一段约30词的英文小短文。
 
 要求：
-1. 文章长度 400-500 词
-2. 全文必须使用英文
-3. 自然融入所有给定单词，使用 **加粗** 标注这些单词
-4. 文章难度匹配目标考试水平
-5. 主题贴近考试常见话题（社会、科技、教育、环境、经济等）
-6. 文章结构完整，有引入、展开、总结
-7. 在文章末尾列出所有加粗单词的中文释义
+1. 长度 25-35 词
+2. 全文使用英文
+3. 自然融入所有给定单词，并用 **加粗** 标注这些单词
+4. 句子简单清晰，适合背单词场景
+5. 不要输出标题、解释或其他任何内容，只输出段落本身"""
 
-请只输出文章内容，不要输出其他解释。"""
+EVALUATE_SYSTEM_PROMPT = """你是一位英语教学专家，负责评估学生的翻译。
+学生把一段英文小段翻译成了中文，你需要：
+1. 逐个判断目标单词是否被准确翻译（在句中的含义是否译对）
+2. 判断学生对整段句意的理解情况
+3. 给出中文反馈
 
-QUESTIONS_SYSTEM_PROMPT = """你是一位英语考试出题专家。
-请根据给定的英文文章，生成英语阅读理解题目。
-
-要求：
-1. 生成 3 道选择题（每题 4 个选项 A/B/C/D）和 1 道简答题
-2. 题目考察对文章主旨、细节、词汇含义的理解
-3. 题目、选项、解析、参考答案一律使用英文，禁止出现中文
-4. 选择题需标注正确答案
-5. 简答题需提供参考答案
-6. 每道题附带简短解析
-
-请严格按以下 JSON 格式输出（不要输出其他内容）：
-```json
-[
-  {
-    "type": "choice",
-    "question": "According to the passage, ...",
-    "options": {"A": "...", "B": "...", "C": "...", "D": "..."},
-    "answer": "A",
-    "explanation": "..."
-  },
-  {
-    "type": "short_answer",
-    "question": "...",
-    "answer": "...",
-    "explanation": "..."
-  }
-]
-```"""
+请严格按以下 JSON 格式输出（不要输出其他任何内容）：
+{
+  "score": 0到100的整数,
+  "feedback": "整体评价（中文，2-4句）",
+  "word_accuracy": [
+    {"word": "目标单词", "correct": true或false, "note": "该词翻译情况点评（中文）"}
+  ],
+  "understanding": "句意理解情况点评（中文，1-2句）",
+  "verdicts": {"目标单词": true或false}
+}
+其中 verdicts 表示每个目标单词是否被正确理解和翻译：true=掌握，false=未掌握。"""
 
 MAX_RETRIES = 3  # LLM 偶发空响应，最多重试次数
 RETRY_DELAYS = (1, 2)  # 每次重试前的等待秒数
 
 
-async def generate_article(words: list[dict], target: str) -> str:
-    """
-    生成包含指定单词的英文文章
-
-    Args:
-        words: 单词列表 [{"word": "abandon", "meaning": "v. 放弃"}]
-        target: 目标考试 (考研/四六级)
-
-    Returns:
-        生成的文章文本
-    """
-    word_list_str = "\n".join(
-        f"- {w['word']}: {w['meaning']}" for w in words
-    )
-
-    user_message = f"""目标考试: {target}
-
-请融入以下单词生成文章：
-{word_list_str}"""
-
-    messages = [
-        {"role": "system", "content": ARTICLE_SYSTEM_PROMPT},
-        {"role": "user", "content": user_message},
-    ]
-
-    # LLM 偶发返回空内容，自动重试
-    for attempt in range(MAX_RETRIES):
-        article = await chat_completion(messages, temperature=0.8)
-        if article and article.strip():
-            return article.strip()
-        if attempt < MAX_RETRIES - 1:
-            await asyncio.sleep(RETRY_DELAYS[min(attempt, len(RETRY_DELAYS) - 1)])
-
-    raise RuntimeError("AI 连续多次返回空内容，请稍后重试")
-
-
-async def generate_questions(article: str, target: str) -> list[dict]:
-    """
-    基于文章生成阅读理解题目
-
-    Args:
-        article: 英文文章内容
-        target: 目标考试
-
-    Returns:
-        题目列表
-    """
-    user_message = f"""目标考试: {target}
-
-文章内容：
-{article}
-
-请根据以上文章生成题目。"""
-
-    messages = [
-        {"role": "system", "content": QUESTIONS_SYSTEM_PROMPT},
-        {"role": "user", "content": user_message},
-    ]
-
-    # LLM 偶发返回空内容或非 JSON，自动重试
-    for attempt in range(MAX_RETRIES):
-        response = await chat_completion(messages, temperature=0.5)
-        questions = _parse_questions(response or "")
-        if questions:
-            return questions
-        if attempt < MAX_RETRIES - 1:
-            await asyncio.sleep(RETRY_DELAYS[min(attempt, len(RETRY_DELAYS) - 1)])
-
-    raise RuntimeError("AI 多次返回无效内容，请稍后重试")
-
-
-def _parse_questions(response: str) -> list[dict]:
-    """从 LLM 响应中解析 JSON 题目列表，解析失败返回空列表"""
-    # 尝试提取 JSON 块
+def _parse_json(response: str) -> dict:
+    """从 LLM 响应中解析 JSON 对象，解析失败返回空 dict"""
     if "```json" in response:
         json_str = response.split("```json")[1].split("```")[0].strip()
     elif "```" in response:
@@ -135,9 +47,96 @@ def _parse_questions(response: str) -> list[dict]:
         json_str = response.strip()
 
     try:
-        questions = json.loads(json_str)
-        if isinstance(questions, list) and questions:
-            return questions
+        result = json.loads(json_str)
+        if isinstance(result, dict):
+            return result
     except (json.JSONDecodeError, IndexError):
         pass
-    return []
+    return {}
+
+
+async def generate_passage(words: list[dict], target: str = "") -> str:
+    """
+    生成包含指定单词的约30词英文小段
+
+    Args:
+        words: 单词列表 [{"word": "abandon", "meaning": "v. 放弃"}]
+        target: 目标考试 (考研/四六级)
+
+    Returns:
+        生成的小段文本
+    """
+    word_list_str = "\n".join(
+        f"- {w['word']}: {w['meaning']}" for w in words
+    )
+
+    user_message = f"""目标考试: {target}
+
+请用以下单词生成约30词的小段：
+{word_list_str}"""
+
+    messages = [
+        {"role": "system", "content": PASSAGE_SYSTEM_PROMPT},
+        {"role": "user", "content": user_message},
+    ]
+
+    # LLM 偶发返回空内容，自动重试
+    for attempt in range(MAX_RETRIES):
+        passage = await chat_completion(messages, temperature=0.8)
+        if passage and passage.strip():
+            return passage.strip()
+        if attempt < MAX_RETRIES - 1:
+            await asyncio.sleep(RETRY_DELAYS[min(attempt, len(RETRY_DELAYS) - 1)])
+
+    raise RuntimeError("AI 连续多次返回空内容，请稍后重试")
+
+
+async def evaluate_translation(
+    passage: str,
+    user_translation: str,
+    words: list[dict],
+) -> dict:
+    """
+    评估用户对小段的翻译质量
+
+    Args:
+        passage: 英文小段
+        user_translation: 用户的中文翻译
+        words: 目标单词列表 [{"word": "abandon", "meaning": "v. 放弃"}]
+
+    Returns:
+        评估结果 dict: score / feedback / word_accuracy / understanding / verdicts
+    """
+    word_list_str = "\n".join(
+        f"- {w['word']}: {w['meaning']}" for w in words
+    )
+
+    user_message = f"""英文小段：
+{passage}
+
+目标单词：
+{word_list_str}
+
+学生的翻译：
+{user_translation}
+
+请评估该翻译的质量。"""
+
+    messages = [
+        {"role": "system", "content": EVALUATE_SYSTEM_PROMPT},
+        {"role": "user", "content": user_message},
+    ]
+
+    # LLM 偶发返回空内容或非 JSON，自动重试
+    for attempt in range(MAX_RETRIES):
+        response = await chat_completion(messages, temperature=0.3)
+        result = _parse_json(response or "")
+        if result and "word_accuracy" in result and "verdicts" in result:
+            result.setdefault("score", 0)
+            result.setdefault("feedback", "")
+            result.setdefault("understanding", "")
+            return result
+        if attempt < MAX_RETRIES - 1:
+            await asyncio.sleep(RETRY_DELAYS[min(attempt, len(RETRY_DELAYS) - 1)])
+
+    raise RuntimeError("AI 多次返回无效评估，请稍后重试")

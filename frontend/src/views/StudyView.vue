@@ -49,8 +49,41 @@
         </div>
       </div>
 
-      <!-- 词表有词：显示学习数量选择 -->
+      <!-- 词表有词：显示学习模式 + 数量选择 -->
       <div v-else class="text-center py-12">
+        <!-- 模式选择 -->
+        <h2 class="text-xl font-semibold mb-4">选择学习模式</h2>
+        <div class="flex gap-3 justify-center mb-8">
+          <button
+            @click="selectMode('new')"
+            class="px-6 py-3 rounded-lg border text-sm font-medium transition-colors"
+            :class="selectedMode === 'new'
+              ? 'bg-indigo-600 text-white border-indigo-600'
+              : 'bg-white text-gray-700 border-gray-300 hover:border-indigo-400'"
+          >
+            学新词
+            <span class="block text-xs mt-1 opacity-80">
+              剩余 {{ studyData?.new_available ?? 0 }} 词
+            </span>
+          </button>
+          <button
+            @click="selectMode('review')"
+            class="px-6 py-3 rounded-lg border text-sm font-medium transition-colors"
+            :class="selectedMode === 'review'
+              ? 'bg-indigo-600 text-white border-indigo-600'
+              : 'bg-white text-gray-700 border-gray-300 hover:border-indigo-400'"
+          >
+            复习
+            <span class="block text-xs mt-1 opacity-80">
+              待复习 {{ studyData?.review_available ?? 0 }} 词
+            </span>
+          </button>
+        </div>
+
+        <!-- 空结果提示 -->
+        <p v-if="emptyHint" class="text-red-500 text-sm mb-4">{{ emptyHint }}</p>
+
+        <!-- 数量选择 -->
         <h2 class="text-xl font-semibold mb-2">本次学多少个？</h2>
         <p class="text-gray-500 mb-6" v-if="studyData">
           {{ studyData.word_list.display_name }} · 词表共 {{ studyData.total_available }} 词
@@ -197,6 +230,8 @@ const currentIndex = ref(0)
 const flipped = ref(false)
 const recordId = ref(null)
 const selectedCount = ref(10)
+const selectedMode = ref('new')
+const emptyHint = ref('')
 const quickOptions = [5, 10, 15, 20, 30, 50]
 const showExample = ref(false)
 const uploadMsg = ref('')
@@ -223,8 +258,19 @@ onMounted(async () => {
 const startStudy = async () => {
   loading.value = true
   try {
-    const res = await getTodayWords(props.wordListId, selectedCount.value)
+    const res = await getTodayWords(props.wordListId, selectedCount.value, selectedMode.value)
     studyData.value = res.data
+    // 空结果提示：该模式没有可学的词
+    if (!res.data.words || res.data.words.length === 0) {
+      if (selectedMode.value === 'review') {
+        emptyHint.value = '暂无可复习的词，请先学新词'
+      } else {
+        emptyHint.value = '新词已全部学完，去复习吧'
+      }
+      loading.value = false
+      return
+    }
+    emptyHint.value = ''
     words.value = res.data.words
     recordId.value = res.data.record_id
     currentIndex.value = 0
@@ -233,6 +279,7 @@ const startStudy = async () => {
     completed.value = false
   } catch (e) {
     console.error('获取今日单词失败:', e)
+    emptyHint.value = e.response?.data?.detail || e.message || '请求失败，请检查后端是否启动'
   } finally {
     loading.value = false
   }
@@ -244,10 +291,16 @@ const continueStudy = () => {
   words.value = []
   currentIndex.value = 0
   flipped.value = false
+  emptyHint.value = ''
 }
 
 const flipCard = () => {
   flipped.value = !flipped.value
+}
+
+const selectMode = (m) => {
+  selectedMode.value = m
+  emptyHint.value = ''
 }
 
 const markAndNext = async (known) => {

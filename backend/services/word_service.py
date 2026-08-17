@@ -191,48 +191,59 @@ async def get_words_paginated(
     return words, total
 
 
-async def get_today_study_words(db: AsyncSession, word_list_id: int, count: int | None = None) -> tuple[list[Word], StudyRecord]:
+async def get_today_study_words(db: AsyncSession, word_list_id: int, count: int | None = None, mode: str = "new") -> tuple[list[Word], StudyRecord]:
     """
     创建新的学习会话:
-    1. 优先返回需要复习的单词
-    2. 补充新单词直到达到指定数量
+    - mode="review": 取已到期需复习的词（next_review_date <= 今天 且 familiarity<5）
+    - mode="new": 取所有未学过的词作为新词
     """
     today = date.today()
     daily_count = count if count and count > 0 else settings.study.daily_word_count
 
-    # 1. 获取需要复习的单词
-    review_result = await db.execute(
-        select(WordProgress).where(
-            and_(
-                WordProgress.word_list_id == word_list_id,
-                WordProgress.next_review_date <= today,
-                WordProgress.familiarity < 5,
+    # 先初始化，避免某个分支没走到时变量未定义
+    review_word_ids = []
+    new_words = []
+
+    # 1. 复习模式：取已到期未掌握的词（familiarity<5 且 next_review_date <= 今天）
+    #    用 next_review_date 判断是否到期，而不是 last_study_date，
+    #    否则会出现"今天学过立刻出现在复习、过一天反而消失"的问题
+    if mode == "review":
+        review_result = await db.execute(
+            select(WordProgress)
+            .where(
+                and_(
+                    WordProgress.word_list_id == word_list_id,
+                    WordProgress.next_review_date <= today,
+                    WordProgress.familiarity < 5,
+                )
             )
-        ).limit(daily_count // 2)
-    )
-    review_progress = list(review_result.scalars().all())
-    review_word_ids = [p.word_id for p in review_progress]
-
-    # 2. 获取新单词（未学过的）
-    new_count = daily_count - len(review_word_ids)
-    learned_result = await db.execute(
-        select(WordProgress.word_id).where(
-            WordProgress.word_list_id == word_list_id
+            .order_by(WordProgress.next_review_date)
+            .limit(daily_count)
         )
-    )
-    learned_ids = [row[0] for row in learned_result.all()]
+        review_progress = list(review_result.scalars().all())
+        review_word_ids = [p.word_id for p in review_progress]
+        # 没有可复习的词时返回空列表，由前端提示用户
 
-    new_query = select(Word).where(
-        and_(
-            Word.word_list_id == word_list_id,
+    # 2. 新词模式：取所有没学过的词
+    if mode == "new":
+        # 查所有学过的 word_id（用于排除）
+        learned_result = await db.execute(
+            select(WordProgress.word_id).where(
+                WordProgress.word_list_id == word_list_id
+            )
         )
-    )
-    if learned_ids:
-        new_query = new_query.where(Word.id.notin_(learned_ids))
-    new_query = new_query.order_by(Word.order_index).limit(new_count)
+        learned_ids = [row[0] for row in learned_result.all()]
 
-    new_result = await db.execute(new_query)
-    new_words = list(new_result.scalars().all())
+        # 从 words 表取没学过的词
+        new_query = select(Word).where(
+            Word.word_list_id == word_list_id
+        )
+        if learned_ids:
+            new_query = new_query.where(Word.id.notin_(learned_ids))
+        new_query = new_query.order_by(Word.order_index).limit(daily_count)
+
+        new_result = await db.execute(new_query)
+        new_words = list(new_result.scalars().all())
 
     # 合并
     all_word_ids = review_word_ids + [w.id for w in new_words]
@@ -242,7 +253,9 @@ async def get_today_study_words(db: AsyncSession, word_list_id: int, count: int 
         review_words_result = await db.execute(
             select(Word).where(Word.id.in_(review_word_ids))
         )
-        review_words = list(review_words_result.scalars().all())
+        review_words_by_id = {w.id: w for w in review_words_result.scalars().all()}
+        # 按到期顺序（review_word_ids 已按 next_review_date 排序）返回
+        review_words = [review_words_by_id[i] for i in review_word_ids if i in review_words_by_id]
     else:
         review_words = []
 

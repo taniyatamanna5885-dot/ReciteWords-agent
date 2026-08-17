@@ -3,11 +3,11 @@ from datetime import date
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
-from sqlalchemy import select
+from sqlalchemy import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from database import get_db
-from models import WordList, Word, StudyRecord
+from models import WordList, Word, StudyRecord, WordProgress
 from services.word_service import (
     get_today_study_words,
     mark_word_progress,
@@ -33,6 +33,7 @@ class CompleteRequest(BaseModel):
 async def get_today_words(
     word_list_id: int,
     count: int = Query(0, ge=0, le=200, description="学习数量，0表示仅查询不创建记录"),
+    mode: str = Query("new", pattern="^(review|new)$", description="学习模式，review或new"),
     db: AsyncSession = Depends(get_db),
 ):
     """获取今日学习单词"""
@@ -51,6 +52,25 @@ async def get_today_words(
 
     # count=0: 仅返回词表信息，不创建记录也不查历史
     if count == 0:
+        # 可复习词数：已到期（next_review_date <= 今天）且未掌握（familiarity < 5）
+        review_r = await db.execute(
+            select(func.count()).select_from(WordProgress).where(
+                WordProgress.word_list_id == word_list_id,
+                WordProgress.next_review_date <= date.today(),
+                WordProgress.familiarity < 5,
+            )
+        )
+        review_available = review_r.scalar()
+        # 学过的词总数
+        learned_r = await db.execute(
+            select(func.count()).select_from(WordProgress).where(
+                WordProgress.word_list_id == word_list_id,
+            )
+        )
+        learned_total = learned_r.scalar()
+        # 剩余新词数 = 词表总数 - 学过的词数
+        new_available = max(0, word_list.word_count - learned_total)
+
         return {
             "record_id": None,
             "study_date": str(date.today()),
@@ -59,10 +79,12 @@ async def get_today_words(
             "words": [],
             "total": 0,
             "total_available": word_list.word_count,
+            "review_available": review_available,
+            "new_available": new_available,
         }
 
     # count>0: 创建或获取学习记录
-    words, record = await get_today_study_words(db, word_list_id, count=count)
+    words, record = await get_today_study_words(db, word_list_id, count=count, mode=mode)
 
     return {
         "record_id": record.id,

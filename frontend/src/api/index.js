@@ -21,8 +21,8 @@ export const uploadWordList = (file, name = '') => {
 export const deleteWordList = (name) => api.delete(`/wordlists/${name}`)
 
 // 学习 API
-export const getTodayWords = (wordListId, count = 0) =>
-  api.get('/study/today', { params: { word_list_id: wordListId, count } })
+export const getTodayWords = (wordListId, count = 0, mode = 'new') =>
+  api.get('/study/today', { params: { word_list_id: wordListId, count, mode } })
 export const markWord = (wordId, wordListId, known) =>
   api.post('/study/mark', { word_id: wordId, word_list_id: wordListId, known })
 export const completeStudy = (recordId) =>

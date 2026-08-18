@@ -15,11 +15,12 @@ PASSAGE_SYSTEM_PROMPT = """你是一位英语教学专家。
 4. 句子简单清晰，适合背单词场景
 5. 不要输出标题、解释或其他任何内容，只输出段落本身"""
 
-EVALUATE_SYSTEM_PROMPT = """你是一位英语教学专家，负责评估学生的翻译。
+EVALUATE_SYSTEM_PROMPT = """你是一位严格的英语教学专家，负责评估学生的翻译。
 学生把一段英文小段翻译成了中文，你需要：
 1. 逐个判断目标单词是否被准确翻译（在句中的含义是否译对）
-2. 判断学生对整段句意的理解情况
-3. 给出中文反馈
+2. 严格判断学生对整段句意的理解情况：逐句核对，凡是漏译、错译、增译、逻辑关系弄反、时态或语气失真，都要明确指出；不得因为"大意差不多"就放行
+3. 给出完整参考翻译
+4. 给出中文反馈
 
 请严格按以下 JSON 格式输出（不要输出其他任何内容）：
 {
@@ -28,10 +29,15 @@ EVALUATE_SYSTEM_PROMPT = """你是一位英语教学专家，负责评估学生�
   "word_accuracy": [
     {"word": "目标单词", "correct": true或false, "note": "该词翻译情况点评（中文）"}
   ],
-  "understanding": "句意理解情况点评（中文，1-2句）",
+  "understanding_level": "accurate或partial或poor",
+  "understanding": "句意理解点评（中文，逐句核对，明确指出漏译/错译/曲解之处）",
+  "reference_translation": "完整的参考翻译（中文，忠实原文逐句翻译，不得省略任何分句）",
   "verdicts": {"目标单词": true或false}
 }
-其中 verdicts 表示每个目标单词是否被正确理解和翻译：true=掌握，false=未掌握。"""
+字段说明：
+- understanding_level: accurate=句意完整准确；partial=部分正确但有漏译/错译/曲解；poor=句意理解存在严重错误
+- reference_translation 必须覆盖原文每一个分句，前后逻辑完整
+- verdicts 表示每个目标单词是否被正确理解和翻译：true=掌握，false=未掌握"""
 
 MAX_RETRIES = 3  # LLM 偶发空响应，最多重试次数
 RETRY_DELAYS = (1, 2)  # 每次重试前的等待秒数
@@ -105,7 +111,8 @@ async def evaluate_translation(
         words: 目标单词列表 [{"word": "abandon", "meaning": "v. 放弃"}]
 
     Returns:
-        评估结果 dict: score / feedback / word_accuracy / understanding / verdicts
+        评估结果 dict: score / feedback / word_accuracy / understanding_level /
+        understanding / reference_translation / verdicts
     """
     word_list_str = "\n".join(
         f"- {w['word']}: {w['meaning']}" for w in words
@@ -120,7 +127,7 @@ async def evaluate_translation(
 学生的翻译：
 {user_translation}
 
-请评估该翻译的质量。"""
+请严格评估该翻译的质量。"""
 
     messages = [
         {"role": "system", "content": EVALUATE_SYSTEM_PROMPT},
@@ -131,10 +138,16 @@ async def evaluate_translation(
     for attempt in range(MAX_RETRIES):
         response = await chat_completion(messages, temperature=0.3)
         result = _parse_json(response or "")
-        if result and "word_accuracy" in result and "verdicts" in result:
+        if (
+            result
+            and "word_accuracy" in result
+            and "verdicts" in result
+            and "reference_translation" in result
+        ):
             result.setdefault("score", 0)
             result.setdefault("feedback", "")
             result.setdefault("understanding", "")
+            result.setdefault("understanding_level", "partial")
             return result
         if attempt < MAX_RETRIES - 1:
             await asyncio.sleep(RETRY_DELAYS[min(attempt, len(RETRY_DELAYS) - 1)])

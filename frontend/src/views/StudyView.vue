@@ -289,9 +289,30 @@
         </div>
 
         <!-- 句意理解 -->
-        <div v-if="evaluation?.understanding" class="mb-6 p-4 bg-blue-50 rounded-xl">
-          <p class="text-sm font-medium text-blue-700 mb-1">句意理解</p>
-          <p class="text-sm text-blue-800">{{ evaluation.understanding }}</p>
+        <div v-if="evaluation?.understanding" class="mb-6 p-4 rounded-xl"
+          :class="understandingClass">
+          <div class="flex items-center justify-between mb-1">
+            <p class="text-sm font-medium">句意理解（严格判定）</p>
+            <span
+              class="text-xs px-2 py-1 rounded-full font-medium"
+              :class="understandingBadgeClass"
+            >
+              {{ understandingLabel }}
+            </span>
+          </div>
+          <p class="text-sm mt-1">{{ evaluation.understanding }}</p>
+        </div>
+
+        <!-- 完整原句 + 参考翻译 -->
+        <div class="mb-6 grid gap-4 sm:grid-cols-2">
+          <div class="p-4 bg-gray-50 rounded-xl">
+            <p class="text-sm font-medium text-gray-600 mb-2">原文（完整原句）</p>
+            <div class="text-sm text-gray-800 leading-relaxed" v-html="renderedPassage"></div>
+          </div>
+          <div class="p-4 bg-indigo-50 rounded-xl">
+            <p class="text-sm font-medium text-indigo-700 mb-2">参考翻译</p>
+            <p class="text-sm text-indigo-900 leading-relaxed">{{ evaluation?.reference_translation }}</p>
+          </div>
         </div>
 
         <!-- 三个选项 -->
@@ -439,6 +460,30 @@ const scoreClass = computed(() => {
   if (s >= 80) return 'bg-green-50 text-green-700'
   if (s >= 60) return 'bg-yellow-50 text-yellow-700'
   return 'bg-red-50 text-red-600'
+})
+
+// 严格句意理解等级
+const understandingLabel = computed(() => {
+  const map = { accurate: '理解准确', partial: '部分理解', poor: '理解有误' }
+  return map[evaluation.value?.understanding_level] || '未判定'
+})
+
+const understandingClass = computed(() => {
+  const map = {
+    accurate: 'bg-green-50 text-green-800',
+    partial: 'bg-yellow-50 text-yellow-800',
+    poor: 'bg-red-50 text-red-700',
+  }
+  return map[evaluation.value?.understanding_level] || 'bg-blue-50 text-blue-800'
+})
+
+const understandingBadgeClass = computed(() => {
+  const map = {
+    accurate: 'bg-green-100 text-green-700',
+    partial: 'bg-yellow-100 text-yellow-700',
+    poor: 'bg-red-100 text-red-600',
+  }
+  return map[evaluation.value?.understanding_level] || 'bg-gray-100 text-gray-600'
 })
 
 onMounted(async () => {
